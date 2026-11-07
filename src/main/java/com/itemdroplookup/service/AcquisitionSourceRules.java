@@ -10,7 +10,7 @@ import static com.itemdroplookup.service.AcquisitionEventLookupService.*;
 import java.util.Set;
 
 /** Narrow exclusions for records that cannot provide ordinary-game acquisition. */
-final class AcquisitionSourceRules
+public final class AcquisitionSourceRules
 {
     // Each exact Wiki title was checked on 2026-11-02. All belong to the removed
     // Trailblazer Reloaded League relic family, including cache-only variants.
@@ -88,10 +88,60 @@ final class AcquisitionSourceRules
 
     private static final Set<String> ANIMATOR_METALS = Set.of("bronze", "iron", "steel", "black", "mithril", "adamant", "rune");
 
+    // Exact prerelease identities, verified against Sailing Beta Content and beta
+    // cache IDs. See tools/fixtures/source_corrections/beta-matched-pages.json.
+    // Keep raw Wiki snapshots for audit; exclude before any matching or indexing.
+    private static final Set<String> SAILING_TEST_SOURCES = Set.of(
+            "baby sea kraken",
+            "catherby monodon",
+            "crandor shark",
+            "deep sea kraken",
+            "famished shark",
+            "karamjan tiger shark",
+            "kharazi monodon",
+            "ogre monodon",
+            "sea hawk",
+            "sea monodon");
+    private static final Set<String> SAILING_TEST_ITEMS = Set.of(
+            "baby kraken head",
+            "baby sea kraken blood",
+            "baby sea kraken tentacle",
+            "crandor shark fin",
+            "deep sea kraken tentacle",
+            "famished shark fin",
+            "karamjan tiger shark fin",
+            "monodon bones",
+            "pristine monodon horn",
+            "raw seal meat",
+            "sea hawk feather",
+            "shark jaw (sailing alpha)");
+
+    public static boolean isPlayableItem(String itemName)
+    {
+        String item = normalized(itemName);
+        return !SAILING_TEST_ITEMS.contains(item)
+                && !item.contains("(sailing alpha)") && !item.contains("(sailing beta)");
+    }
+
+    static boolean isAcquisitionSource(String sourceName)
+    {
+        String source = normalized(sourceName);
+        return !source.equals("lost property shop") && !source.startsWith("lost property shop (")
+                && !SAILING_TEST_SOURCES.contains(source)
+                && !source.contains("(sailing alpha)") && !source.contains("(sailing beta)");
+    }
+
+    private static String normalized(String value)
+    {
+        return value == null ? "" : value.replace('_', ' ').replace('’', '\'')
+                .trim().toLowerCase(Locale.ROOT);
+    }
+
     private AcquisitionSourceRules() { }
 
     static boolean isOrdinaryDrop(String itemName, String monsterName)
     {
+        if (!isPlayableItem(itemName) || !isAcquisitionSource(monsterName)) return false;
         String monster = monsterName.trim().toLowerCase(Locale.ROOT);
         if (HISTORICAL_LEAGUE_NPCS.contains(monster))
         {

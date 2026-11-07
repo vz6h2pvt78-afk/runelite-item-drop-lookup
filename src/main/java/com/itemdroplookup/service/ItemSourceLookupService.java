@@ -57,6 +57,8 @@ public class ItemSourceLookupService
     // These corrections are exact shop names, not guesses from shop categories.
     private static final Map<String, String> VERIFIED_CURRENCIES = Map.of(
             "TzHaar-Mej-Roh's Rune Store", "Tokkul",
+            "TzHaar-Hur-Tel's Equipment Store", "Tokkul",
+            "TzHaar-Hur-Zal's Equipment Store", "Tokkul",
             "Agility Arena Store", "Brimhaven vouchers",
             "Brimhaven Agility Arena Ticket Exchange", "discontinued Agility arena tickets",
             "Bounty Hunter Store", "Bounty Hunter points",
@@ -190,6 +192,8 @@ public class ItemSourceLookupService
             record.acquisitionMethod = method;
             merged.add(record);
         }
+        merged.removeIf(record -> !AcquisitionSourceRules.isPlayableItem(record.itemName)
+                || !AcquisitionSourceRules.isAcquisitionSource(record.sourceName));
         // A zero-stock shop relies on player sales; it is not a reliable purchase
         // option. Filter before expanding packs so derived offers follow this rule.
         merged.removeIf(record -> record.sourceType != null
@@ -338,7 +342,10 @@ public class ItemSourceLookupService
 
             List<ItemSourceRecord> records = gson.fromJson(reader, listType);
 
-            return records != null ? records : Collections.emptyList();
+            if (records == null) return Collections.emptyList();
+            records.removeIf(record -> !AcquisitionSourceRules.isPlayableItem(record.itemName)
+                    || !AcquisitionSourceRules.isAcquisitionSource(record.sourceName));
+            return records;
         }
         catch (Exception ex)
         {

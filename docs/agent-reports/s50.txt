@@ -1,0 +1,17 @@
+S50 - Source eligibility and superior context
+
+S50: source eligibility, Tokkul and superior spawn corrections.
+Starting source includes the S49 documentation follow-up; accepted S49 runtime/tag and C3g remain unchanged.
+Excluded 57 Lost Property recovery offers and all 12 primary-verified Sailing alpha/beta item identities. Removed 128 rows from ten test-only monsters plus one Raw seal meat test-item row under current Shark (Sailing). Current Sailing sources retained. Exclusions run before lookup/indexing and canonical/browse selection; generator excludes Lost Property on refresh.
+Corrected 19 TzHaar equipment-store offers to Tokkul, preserving numeric prices and explaining the Karamja gloves discount.
+Added exact, evidenced superior spawn context for 36 monsters; existing Basilisk Sentinel context retained. Matching task and Bigger and Badder unlocked/enabled are spawn conditions, not a new kill-eligibility rule. No inferred Slayer levels or drop-rate conversion.
+Validation: 290 Java tests on normal and standard packaged build; 226 Python tests; all schema/generator/resource/font/API checks. 5,653 exact identities compared with S49: 43 prior JSON resources unchanged; every other source/rate unchanged. Inspected actual Swing correction renders at standard/larger text. Backup recovery and official distribution verification follow separately.
+Native acceptance pending: Obsidian cape uses Tokkul; no Lost Property shop; no Sailing alpha/beta choices; both Insatiable Bloodveld cards and details explain spawn requirements and preserve their distinct rates. Copy report and Back retain exact source/item context.
+Deferred: independently reviewed superior-unique coverage audit. Both Bloodveld superior unique tables are missing from bundled data; no guessed rates added. Review all accepted superior names against explicit primary tertiary tables and preserve current drops. Blood-starved venator is not bundled and requires its separate off-task exception review.
+GPT branch review: scope accepted; requested strict/broad/catalog identity-exclusion gates implemented. S50 is local only, not a change to open Hub PR #20207.
+
+
+Starting commit 2f3cbc9a14977dd34b2790844f1db479daf271fc
+Build development-2026-11-07-s50-source-corrections
+Official package SHA256 be68990ff8b94d10b3d0a3fa27436074e9f314b9a2f006d7d443a0549229f58b
+Human acceptance pending.

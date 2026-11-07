@@ -45,7 +45,7 @@ public class AccessRequirementLookupServiceTest
         assertEquals(2, spawn.getEvidence().size());
         assertEquals(15373808L, spawn.getEvidence().get(0).getRevisionId());
         assertEquals(15340714L, spawn.getEvidence().get(1).getRevisionId());
-        for (String other : new String[]{"Basilisk Knight", "Basilisk", "Night beast", "Vorkath"})
+        for (String other : new String[]{"Basilisk Knight", "Basilisk", "Vorkath"})
             assertFalse(facts(other, "Coins").stream().anyMatch(AccessRequirement::isSpawnContext));
         DropLookupService drops = new DropLookupService(new Gson());
         List<DropSource> jaw = drops.searchByItemName("Basilisk jaw");
@@ -102,7 +102,7 @@ public class AccessRequirementLookupServiceTest
             {
                 if (!parents.containsKey(source.getMonsterName())) continue;
                 List<AccessRequirement> facts = access.forSource(source);
-                assertFalse(facts.stream().anyMatch(AccessRequirement::isSpawnContext));
+                assertEquals(1, facts.stream().filter(AccessRequirement::isSpawnContext).count());
                 AccessRequirement context = AccessRequirement.perRollContextIn(facts);
                 if (context == null)
                 {
@@ -320,7 +320,7 @@ public class AccessRequirementLookupServiceTest
         assertEquals(Integer.valueOf(85), facts("Abyssal demon", "Abyssal whip").get(0).getLevel());
         assertEquals(1, facts(" abyssal_demon ", "Abyssal whip").size());
         assertFalse(facts("Abyssal Sire", "Abyssal whip").stream().anyMatch(f -> f.getId().startsWith("abyssal-demon-")));
-        assertTrue(facts("Greater abyssal demon", "Abyssal whip").isEmpty());
+        assertTrue(facts("Greater abyssal demon", "Abyssal whip").stream().allMatch(AccessRequirement::isSpawnContext));
     }
 
     @Test

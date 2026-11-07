@@ -256,6 +256,7 @@ public class AccessRequirementLookupService
         Set<String> ids = new HashSet<>();
         loadResource("/access_requirements.json",ids);
         loadResource("/reviewed_slayer_access.json",ids);
+        loadResource("/superior_spawn_context.json",ids);
         loadResource("/shark_bounty_access.json",ids);
         loadResource("/ocean_bounty_access.json",ids,true);
         loadResource(MonsterLocationLookupService.ITEM_ACCESS_RESOURCE,ids,true);

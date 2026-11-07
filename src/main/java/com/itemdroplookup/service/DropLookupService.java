@@ -264,6 +264,8 @@ public class DropLookupService
             dropRecords = gson.fromJson(reader, listType);
             if (dropRecords != null)
             {
+                dropRecords.removeIf(record -> !AcquisitionSourceRules.isPlayableItem(record.itemName)
+                        || !AcquisitionSourceRules.isAcquisitionSource(record.monsterName));
                 Map<String, DropRecord> additions = ReviewedRows.read(gson, "/dragon_warhammer_source.json",
                         "sources", "itemName", this::readDragonWarhammer);
                 for (DropRecord addition : additions.values())

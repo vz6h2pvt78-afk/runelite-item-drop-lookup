@@ -1,0 +1,546 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-11-07T13:30:34Z",
+  "facts": [
+    {
+      "id": "superior-abhorrent-spectre-spawn",
+      "monsterName": "Abhorrent spectre",
+      "scope": "MONSTER",
+      "appliesTo": "ENCOUNTER_CONTEXT",
+      "type": "CONTEXT",
+      "text": "Superior Slayer monster. May spawn when its regular counterpart is killed on a matching Slayer task with Bigger and Badder unlocked and enabled.",
+      "evidence": [
+        {
+          "page": "Superior slayer monster",
+          "revisionId": 15389037,
+          "sourceUrl": "https://oldschool.runescape.wiki/w/Superior_slayer_monster?oldid=15389037"
+        }
+      ]
+    },
+    {
+      "id": "superior-ancient-custodian-spawn",
+      "monsterName": "Ancient Custodian",
+      "scope": "MONSTER",
+      "appliesTo": "ENCOUNTER_CONTEXT",
+      "type": "CONTEXT",
+      "text": "Superior Slayer monster. May spawn when its regular counterpart is killed on a matching Slayer task with Bigger and Badder unlocked and enabled.",
+      "evidence": [
+        {
+          "page": "Superior slayer monster",
+          "revisionId": 15389037,
+          "sourceUrl": "https://oldschool.runescape.wiki/w/Superior_slayer_monster?oldid=15389037"
+        }
+      ]
+    },
+    {
+      "id": "superior-cave-abomination-spawn",
+      "monsterName": "Cave abomination",
+      "scope": "MONSTER",
+      "appliesTo": "ENCOUNTER_CONTEXT",
+      "type": "CONTEXT",
+      "text": "Superior Slayer monster. May spawn when its regular counterpart is killed on a matching Slayer task with Bigger and Badder unlocked and enabled.",
+      "evidence": [
+        {
+          "page": "Superior slayer monster",
+          "revisionId": 15389037,
+          "sourceUrl": "https://oldschool.runescape.wiki/w/Superior_slayer_monster?oldid=15389037"
+        }
+      ]
+    },
+    {
+      "id": "superior-chasm-crawler-spawn",
+      "monsterName": "Chasm Crawler",
+      "scope": "MONSTER",
+      "appliesTo": "ENCOUNTER_CONTEXT",
+      "type": "CONTEXT",
+      "text": "Superior Slayer monster. May spawn when its regular counterpart is killed on a matching Slayer task with Bigger and Badder unlocked and enabled.",
+      "evidence": [
+        {
+          "page": "Superior slayer monster",
+          "revisionId": 15389037,
+          "sourceUrl": "https://oldschool.runescape.wiki/w/Superior_slayer_monster?oldid=15389037"
+        }
+      ]
+    },
+    {
+      "id": "superior-choke-devil-spawn",
+      "monsterName": "Choke devil",
+      "scope": "MONSTER",
+      "appliesTo": "ENCOUNTER_CONTEXT",
+      "type": "CONTEXT",
+      "text": "Superior Slayer monster. May spawn when its regular counterpart is killed on a matching Slayer task with Bigger and Badder unlocked and enabled.",
+      "evidence": [
+        {
+          "page": "Superior slayer monster",
+          "revisionId": 15389037,
+          "sourceUrl": "https://oldschool.runescape.wiki/w/Superior_slayer_monster?oldid=15389037"
+        }
+      ]
+    },
+    {
+      "id": "superior-cockathrice-spawn",
+      "monsterName": "Cockathrice",
+      "scope": "MONSTER",
+      "appliesTo": "ENCOUNTER_CONTEXT",
+      "type": "CONTEXT",
+      "text": "Superior Slayer monster. May spawn when its regular counterpart is killed on a matching Slayer task with Bigger and Badder unlocked and enabled.",
+      "evidence": [
+        {
+          "page": "Superior slayer monster",
+          "revisionId": 15389037,
+          "sourceUrl": "https://oldschool.runescape.wiki/w/Superior_slayer_monster?oldid=15389037"
+        }
+      ]
+    },
+    {
+      "id": "superior-colossal-hydra-spawn",
+      "monsterName": "Colossal Hydra",
+      "scope": "MONSTER",
+      "appliesTo": "ENCOUNTER_CONTEXT",
+      "type": "CONTEXT",
+      "text": "Superior Slayer monster. May spawn when its regular counterpart is killed on a matching Slayer task with Bigger and Badder unlocked and enabled.",
+      "evidence": [
+        {
+          "page": "Superior slayer monster",
+          "revisionId": 15389037,
+          "sourceUrl": "https://oldschool.runescape.wiki/w/Superior_slayer_monster?oldid=15389037"
+        }
+      ]
+    },
+    {
+      "id": "superior-crushing-hand-spawn",
+      "monsterName": "Crushing hand",
+      "scope": "MONSTER",
+      "appliesTo": "ENCOUNTER_CONTEXT",
+      "type": "CONTEXT",
+      "text": "Superior Slayer monster. May spawn when its regular counterpart is killed on a matching Slayer task with Bigger and Badder unlocked and enabled.",
+      "evidence": [
+        {
+          "page": "Superior slayer monster",
+          "revisionId": 15389037,
+          "sourceUrl": "https://oldschool.runescape.wiki/w/Superior_slayer_monster?oldid=15389037"
+        }
+      ]
+    },
+    {
+      "id": "superior-dire-gryphon-spawn",
+      "monsterName": "Dire gryphon",
+      "scope": "MONSTER",
+      "appliesTo": "ENCOUNTER_CONTEXT",
+      "type": "CONTEXT",
+      "text": "Superior Slayer monster. May spawn when its regular counterpart is killed on a matching Slayer task with Bigger and Badder unlocked and enabled.",
+      "evidence": [
+        {
+          "page": "Superior slayer monster",
+          "revisionId": 15389037,
+          "sourceUrl": "https://oldschool.runescape.wiki/w/Superior_slayer_monster?oldid=15389037"
+        }
+      ]
+    },
+    {
+      "id": "superior-dreadborn-araxyte-spawn",
+      "monsterName": "Dreadborn Araxyte",
+      "scope": "MONSTER",
+      "appliesTo": "ENCOUNTER_CONTEXT",
+      "type": "CONTEXT",
+      "text": "Superior Slayer monster. May spawn when its regular counterpart is killed on a matching Slayer task with Bigger and Badder unlocked and enabled.",
+      "evidence": [
+        {
+          "page": "Superior slayer monster",
+          "revisionId": 15389037,
+          "sourceUrl": "https://oldschool.runescape.wiki/w/Superior_slayer_monster?oldid=15389037"
+        }
+      ]
+    },
+    {
+      "id": "superior-elder-aquanite-spawn",
+      "monsterName": "Elder aquanite",
+      "scope": "MONSTER",
+      "appliesTo": "ENCOUNTER_CONTEXT",
+      "type": "CONTEXT",
+      "text": "Superior Slayer monster. May spawn when its regular counterpart is killed on a matching Slayer task with Bigger and Badder unlocked and enabled.",
+      "evidence": [
+        {
+          "page": "Superior slayer monster",
+          "revisionId": 15389037,
+          "sourceUrl": "https://oldschool.runescape.wiki/w/Superior_slayer_monster?oldid=15389037"
+        }
+      ]
+    },
+    {
+      "id": "superior-flaming-pyrelord-spawn",
+      "monsterName": "Flaming pyrelord",
+      "scope": "MONSTER",
+      "appliesTo": "ENCOUNTER_CONTEXT",
+      "type": "CONTEXT",
+      "text": "Superior Slayer monster. May spawn when its regular counterpart is killed on a matching Slayer task with Bigger and Badder unlocked and enabled.",
+      "evidence": [
+        {
+          "page": "Superior slayer monster",
+          "revisionId": 15389037,
+          "sourceUrl": "https://oldschool.runescape.wiki/w/Superior_slayer_monster?oldid=15389037"
+        }
+      ]
+    },
+    {
+      "id": "superior-giant-rockslug-spawn",
+      "monsterName": "Giant rockslug",
+      "scope": "MONSTER",
+      "appliesTo": "ENCOUNTER_CONTEXT",
+      "type": "CONTEXT",
+      "text": "Superior Slayer monster. May spawn when its regular counterpart is killed on a matching Slayer task with Bigger and Badder unlocked and enabled.",
+      "evidence": [
+        {
+          "page": "Superior slayer monster",
+          "revisionId": 15389037,
+          "sourceUrl": "https://oldschool.runescape.wiki/w/Superior_slayer_monster?oldid=15389037"
+        }
+      ]
+    },
+    {
+      "id": "superior-greater-abyssal-demon-spawn",
+      "monsterName": "Greater abyssal demon",
+      "scope": "MONSTER",
+      "appliesTo": "ENCOUNTER_CONTEXT",
+      "type": "CONTEXT",
+      "text": "Superior Slayer monster. May spawn when its regular counterpart is killed on a matching Slayer task with Bigger and Badder unlocked and enabled.",
+      "evidence": [
+        {
+          "page": "Superior slayer monster",
+          "revisionId": 15389037,
+          "sourceUrl": "https://oldschool.runescape.wiki/w/Superior_slayer_monster?oldid=15389037"
+        }
+      ]
+    },
+    {
+      "id": "superior-guardian-drake-spawn",
+      "monsterName": "Guardian Drake",
+      "scope": "MONSTER",
+      "appliesTo": "ENCOUNTER_CONTEXT",
+      "type": "CONTEXT",
+      "text": "Superior Slayer monster. May spawn when its regular counterpart is killed on a matching Slayer task with Bigger and Badder unlocked and enabled.",
+      "evidence": [
+        {
+          "page": "Superior slayer monster",
+          "revisionId": 15389037,
+          "sourceUrl": "https://oldschool.runescape.wiki/w/Superior_slayer_monster?oldid=15389037"
+        }
+      ]
+    },
+    {
+      "id": "superior-infernal-pyrelord-spawn",
+      "monsterName": "Infernal pyrelord",
+      "scope": "MONSTER",
+      "appliesTo": "ENCOUNTER_CONTEXT",
+      "type": "CONTEXT",
+      "text": "Superior Slayer monster. May spawn when its regular counterpart is killed on a matching Slayer task with Bigger and Badder unlocked and enabled.",
+      "evidence": [
+        {
+          "page": "Superior slayer monster",
+          "revisionId": 15389037,
+          "sourceUrl": "https://oldschool.runescape.wiki/w/Superior_slayer_monster?oldid=15389037"
+        }
+      ]
+    },
+    {
+      "id": "superior-insatiable-bloodveld-spawn",
+      "monsterName": "Insatiable Bloodveld",
+      "scope": "MONSTER",
+      "appliesTo": "ENCOUNTER_CONTEXT",
+      "type": "CONTEXT",
+      "text": "Superior Slayer monster. May spawn when its regular counterpart is killed on a matching Slayer task with Bigger and Badder unlocked and enabled.",
+      "evidence": [
+        {
+          "page": "Superior slayer monster",
+          "revisionId": 15389037,
+          "sourceUrl": "https://oldschool.runescape.wiki/w/Superior_slayer_monster?oldid=15389037"
+        }
+      ]
+    },
+    {
+      "id": "superior-insatiable-mutated-bloodveld-spawn",
+      "monsterName": "Insatiable mutated Bloodveld",
+      "scope": "MONSTER",
+      "appliesTo": "ENCOUNTER_CONTEXT",
+      "type": "CONTEXT",
+      "text": "Superior Slayer monster. May spawn when its regular counterpart is killed on a matching Slayer task with Bigger and Badder unlocked and enabled.",
+      "evidence": [
+        {
+          "page": "Superior slayer monster",
+          "revisionId": 15389037,
+          "sourceUrl": "https://oldschool.runescape.wiki/w/Superior_slayer_monster?oldid=15389037"
+        }
+      ]
+    },
+    {
+      "id": "superior-king-kurask-spawn",
+      "monsterName": "King kurask",
+      "scope": "MONSTER",
+      "appliesTo": "ENCOUNTER_CONTEXT",
+      "type": "CONTEXT",
+      "text": "Superior Slayer monster. May spawn when its regular counterpart is killed on a matching Slayer task with Bigger and Badder unlocked and enabled.",
+      "evidence": [
+        {
+          "page": "Superior slayer monster",
+          "revisionId": 15389037,
+          "sourceUrl": "https://oldschool.runescape.wiki/w/Superior_slayer_monster?oldid=15389037"
+        }
+      ]
+    },
+    {
+      "id": "superior-magma-strykewyrm-spawn",
+      "monsterName": "Magma strykewyrm",
+      "scope": "MONSTER",
+      "appliesTo": "ENCOUNTER_CONTEXT",
+      "type": "CONTEXT",
+      "text": "Superior Slayer monster. May spawn when its regular counterpart is killed on a matching Slayer task with Bigger and Badder unlocked and enabled.",
+      "evidence": [
+        {
+          "page": "Superior slayer monster",
+          "revisionId": 15389037,
+          "sourceUrl": "https://oldschool.runescape.wiki/w/Superior_slayer_monster?oldid=15389037"
+        }
+      ]
+    },
+    {
+      "id": "superior-malevolent-mage-spawn",
+      "monsterName": "Malevolent Mage",
+      "scope": "MONSTER",
+      "appliesTo": "ENCOUNTER_CONTEXT",
+      "type": "CONTEXT",
+      "text": "Superior Slayer monster. May spawn when its regular counterpart is killed on a matching Slayer task with Bigger and Badder unlocked and enabled.",
+      "evidence": [
+        {
+          "page": "Superior slayer monster",
+          "revisionId": 15389037,
+          "sourceUrl": "https://oldschool.runescape.wiki/w/Superior_slayer_monster?oldid=15389037"
+        }
+      ]
+    },
+    {
+      "id": "superior-marble-gargoyle-spawn",
+      "monsterName": "Marble gargoyle",
+      "scope": "MONSTER",
+      "appliesTo": "ENCOUNTER_CONTEXT",
+      "type": "CONTEXT",
+      "text": "Superior Slayer monster. May spawn when its regular counterpart is killed on a matching Slayer task with Bigger and Badder unlocked and enabled.",
+      "evidence": [
+        {
+          "page": "Superior slayer monster",
+          "revisionId": 15389037,
+          "sourceUrl": "https://oldschool.runescape.wiki/w/Superior_slayer_monster?oldid=15389037"
+        }
+      ]
+    },
+    {
+      "id": "superior-monstrous-basilisk-spawn",
+      "monsterName": "Monstrous basilisk",
+      "scope": "MONSTER",
+      "appliesTo": "ENCOUNTER_CONTEXT",
+      "type": "CONTEXT",
+      "text": "Superior Slayer monster. May spawn when its regular counterpart is killed on a matching Slayer task with Bigger and Badder unlocked and enabled.",
+      "evidence": [
+        {
+          "page": "Superior slayer monster",
+          "revisionId": 15389037,
+          "sourceUrl": "https://oldschool.runescape.wiki/w/Superior_slayer_monster?oldid=15389037"
+        }
+      ]
+    },
+    {
+      "id": "superior-mutated-terrorbird-spawn",
+      "monsterName": "Mutated Terrorbird",
+      "scope": "MONSTER",
+      "appliesTo": "ENCOUNTER_CONTEXT",
+      "type": "CONTEXT",
+      "text": "Superior Slayer monster. May spawn when its regular counterpart is killed on a matching Slayer task with Bigger and Badder unlocked and enabled.",
+      "evidence": [
+        {
+          "page": "Superior slayer monster",
+          "revisionId": 15389037,
+          "sourceUrl": "https://oldschool.runescape.wiki/w/Superior_slayer_monster?oldid=15389037"
+        }
+      ]
+    },
+    {
+      "id": "superior-mutated-tortoise-spawn",
+      "monsterName": "Mutated Tortoise",
+      "scope": "MONSTER",
+      "appliesTo": "ENCOUNTER_CONTEXT",
+      "type": "CONTEXT",
+      "text": "Superior Slayer monster. May spawn when its regular counterpart is killed on a matching Slayer task with Bigger and Badder unlocked and enabled.",
+      "evidence": [
+        {
+          "page": "Superior slayer monster",
+          "revisionId": 15389037,
+          "sourceUrl": "https://oldschool.runescape.wiki/w/Superior_slayer_monster?oldid=15389037"
+        }
+      ]
+    },
+    {
+      "id": "superior-nechryarch-spawn",
+      "monsterName": "Nechryarch",
+      "scope": "MONSTER",
+      "appliesTo": "ENCOUNTER_CONTEXT",
+      "type": "CONTEXT",
+      "text": "Superior Slayer monster. May spawn when its regular counterpart is killed on a matching Slayer task with Bigger and Badder unlocked and enabled.",
+      "evidence": [
+        {
+          "page": "Superior slayer monster",
+          "revisionId": 15389037,
+          "sourceUrl": "https://oldschool.runescape.wiki/w/Superior_slayer_monster?oldid=15389037"
+        }
+      ]
+    },
+    {
+      "id": "superior-night-beast-spawn",
+      "monsterName": "Night beast",
+      "scope": "MONSTER",
+      "appliesTo": "ENCOUNTER_CONTEXT",
+      "type": "CONTEXT",
+      "text": "Superior Slayer monster. May spawn when its regular counterpart is killed on a matching Slayer task with Bigger and Badder unlocked and enabled.",
+      "evidence": [
+        {
+          "page": "Superior slayer monster",
+          "revisionId": 15389037,
+          "sourceUrl": "https://oldschool.runescape.wiki/w/Superior_slayer_monster?oldid=15389037"
+        }
+      ]
+    },
+    {
+      "id": "superior-nuclear-smoke-devil-spawn",
+      "monsterName": "Nuclear smoke devil",
+      "scope": "MONSTER",
+      "appliesTo": "ENCOUNTER_CONTEXT",
+      "type": "CONTEXT",
+      "text": "Superior Slayer monster. May spawn when its regular counterpart is killed on a matching Slayer task with Bigger and Badder unlocked and enabled.",
+      "evidence": [
+        {
+          "page": "Superior slayer monster",
+          "revisionId": 15389037,
+          "sourceUrl": "https://oldschool.runescape.wiki/w/Superior_slayer_monster?oldid=15389037"
+        }
+      ]
+    },
+    {
+      "id": "superior-repugnant-spectre-spawn",
+      "monsterName": "Repugnant spectre",
+      "scope": "MONSTER",
+      "appliesTo": "ENCOUNTER_CONTEXT",
+      "type": "CONTEXT",
+      "text": "Superior Slayer monster. May spawn when its regular counterpart is killed on a matching Slayer task with Bigger and Badder unlocked and enabled.",
+      "evidence": [
+        {
+          "page": "Superior slayer monster",
+          "revisionId": 15389037,
+          "sourceUrl": "https://oldschool.runescape.wiki/w/Superior_slayer_monster?oldid=15389037"
+        }
+      ]
+    },
+    {
+      "id": "superior-screaming-banshee-spawn",
+      "monsterName": "Screaming banshee",
+      "scope": "MONSTER",
+      "appliesTo": "ENCOUNTER_CONTEXT",
+      "type": "CONTEXT",
+      "text": "Superior Slayer monster. May spawn when its regular counterpart is killed on a matching Slayer task with Bigger and Badder unlocked and enabled.",
+      "evidence": [
+        {
+          "page": "Superior slayer monster",
+          "revisionId": 15389037,
+          "sourceUrl": "https://oldschool.runescape.wiki/w/Superior_slayer_monster?oldid=15389037"
+        }
+      ]
+    },
+    {
+      "id": "superior-screaming-twisted-banshee-spawn",
+      "monsterName": "Screaming twisted banshee",
+      "scope": "MONSTER",
+      "appliesTo": "ENCOUNTER_CONTEXT",
+      "type": "CONTEXT",
+      "text": "Superior Slayer monster. May spawn when its regular counterpart is killed on a matching Slayer task with Bigger and Badder unlocked and enabled.",
+      "evidence": [
+        {
+          "page": "Superior slayer monster",
+          "revisionId": 15389037,
+          "sourceUrl": "https://oldschool.runescape.wiki/w/Superior_slayer_monster?oldid=15389037"
+        }
+      ]
+    },
+    {
+      "id": "superior-shadow-wyrm-spawn",
+      "monsterName": "Shadow Wyrm",
+      "scope": "MONSTER",
+      "appliesTo": "ENCOUNTER_CONTEXT",
+      "type": "CONTEXT",
+      "text": "Superior Slayer monster. May spawn when its regular counterpart is killed on a matching Slayer task with Bigger and Badder unlocked and enabled.",
+      "evidence": [
+        {
+          "page": "Superior slayer monster",
+          "revisionId": 15389037,
+          "sourceUrl": "https://oldschool.runescape.wiki/w/Superior_slayer_monster?oldid=15389037"
+        }
+      ]
+    },
+    {
+      "id": "superior-spiked-turoth-spawn",
+      "monsterName": "Spiked Turoth",
+      "scope": "MONSTER",
+      "appliesTo": "ENCOUNTER_CONTEXT",
+      "type": "CONTEXT",
+      "text": "Superior Slayer monster. May spawn when its regular counterpart is killed on a matching Slayer task with Bigger and Badder unlocked and enabled.",
+      "evidence": [
+        {
+          "page": "Superior slayer monster",
+          "revisionId": 15389037,
+          "sourceUrl": "https://oldschool.runescape.wiki/w/Superior_slayer_monster?oldid=15389037"
+        }
+      ]
+    },
+    {
+      "id": "superior-vitreous-chilled-jelly-spawn",
+      "monsterName": "Vitreous Chilled Jelly",
+      "scope": "MONSTER",
+      "appliesTo": "ENCOUNTER_CONTEXT",
+      "type": "CONTEXT",
+      "text": "Superior Slayer monster. May spawn when its regular counterpart is killed on a matching Slayer task with Bigger and Badder unlocked and enabled.",
+      "evidence": [
+        {
+          "page": "Superior slayer monster",
+          "revisionId": 15389037,
+          "sourceUrl": "https://oldschool.runescape.wiki/w/Superior_slayer_monster?oldid=15389037"
+        }
+      ]
+    },
+    {
+      "id": "superior-vitreous-jelly-spawn",
+      "monsterName": "Vitreous Jelly",
+      "scope": "MONSTER",
+      "appliesTo": "ENCOUNTER_CONTEXT",
+      "type": "CONTEXT",
+      "text": "Superior Slayer monster. May spawn when its regular counterpart is killed on a matching Slayer task with Bigger and Badder unlocked and enabled.",
+      "evidence": [
+        {
+          "page": "Superior slayer monster",
+          "revisionId": 15389037,
+          "sourceUrl": "https://oldschool.runescape.wiki/w/Superior_slayer_monster?oldid=15389037"
+        }
+      ]
+    },
+    {
+      "id": "superior-vitreous-warped-jelly-spawn",
+      "monsterName": "Vitreous Warped Jelly",
+      "scope": "MONSTER",
+      "appliesTo": "ENCOUNTER_CONTEXT",
+      "type": "CONTEXT",
+      "text": "Superior Slayer monster. May spawn when its regular counterpart is killed on a matching Slayer task with Bigger and Badder unlocked and enabled.",
+      "evidence": [
+        {
+          "page": "Superior slayer monster",
+          "revisionId": 15389037,
+          "sourceUrl": "https://oldschool.runescape.wiki/w/Superior_slayer_monster?oldid=15389037"
+        }
+      ]
+    }
+  ]
+}

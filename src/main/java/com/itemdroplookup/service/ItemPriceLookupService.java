@@ -124,6 +124,8 @@ public class ItemPriceLookupService
             Type listType = new TypeToken<List<ItemPriceRecord>>() {}.getType();
 
             itemPriceRecords = gson.fromJson(reader, listType);
+            if (itemPriceRecords != null)
+                itemPriceRecords.removeIf(record -> !AcquisitionSourceRules.isPlayableItem(record.itemName));
 
             if (itemPriceRecords == null)
             {

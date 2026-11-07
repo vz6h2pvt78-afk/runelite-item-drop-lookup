@@ -6,6 +6,7 @@ import com.itemdroplookup.service.DropLookupService;
 import com.itemdroplookup.service.ItemPriceLookupService;
 import com.itemdroplookup.service.ItemSourceLookupService;
 import com.itemdroplookup.service.ItemNameMatching;
+import com.itemdroplookup.service.AcquisitionSourceRules;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
@@ -51,8 +52,20 @@ final class ItemSearchSelection
         this.prices = prices;
         this.dropsService = dropsService;
         this.sourceService = sourceService;
-        browseMembers = canonicalSelection ? Collections.emptyList()
-                : prices.findBrowseGroup(query).map(group -> group.getMembers()).orElse(Collections.emptyList());
+        boolean playable = AcquisitionSourceRules.isPlayableItem(query);
+        browseMembers = !playable || canonicalSelection ? Collections.emptyList()
+                : prices.findBrowseGroup(query).map(group -> group.getMembers().stream()
+                        .filter(AcquisitionSourceRules::isPlayableItem).collect(Collectors.toList())).orElse(Collections.emptyList());
+        if (!playable)
+        {
+            explicitDose = false;
+            broadDiscovery = false;
+            unqualifiedPotionFamily = Optional.empty();
+            exactCatalogItem = Optional.empty();
+            drops = Collections.emptyList();
+            sources = Collections.emptyList();
+            return;
+        }
         if (literalOnly)
         {
             explicitDose = true;

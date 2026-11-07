@@ -21,6 +21,8 @@ nor their conversion to JSON is used to remove source credits or restrictions.
 
 Runtime resources under src/main/resources/:
 
+- `superior_spawn_context.json` adapts the exact named roster and spawn conditions in Superior slayer monster revision 15389037. This adds encounter context without converting drop probabilities or changing drop tables. The separately reviewed Basilisk Sentinel fact remains in use. Primary snapshots are retained in `tools/fixtures/source_corrections/`; those snapshots also support the Lost Property recovery-service exclusion (15349467), exact Sailing prerelease exclusions (each source/item retains its own revision), and Tokkul units for TzHaar-Hur-Tel (15318829), TzHaar-Hur-Zal (15318830), and TzHaar-Mej-Roh (15364315). Raw drop/shop snapshots remain available for audit; excluded records are removed before matching.
+
 - `zenyte_production.json` adapts the creation recipes from Zenyte revision 15357771 and Uncut zenyte revision 15218231. The revision-pinned raw articles and rendered recipe tables are retained in `tools/fixtures/zenyte_production.json`, alongside Zenyte shard revision 15209720. Quantities, separate Crafting levels, boostability, the cut Onyx ingredient, quest, greegree and wall-of-flame conditions remain explicit. Existing shard NPC drops are unchanged.
 
 - `league_echo_exclusions.json` identifies 14 exact League encounters using individually pinned source articles in `tools/fixtures/echo_sources/`. Each entry links its own primary revision. Raw drops are retained, while ordinary acquisition views exclude these reviewed sources. Item identities are derived from their recorded rows.

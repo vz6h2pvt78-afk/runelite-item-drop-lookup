@@ -144,7 +144,7 @@ public class SlayerScopeTest
         assertFalse(facts("Thermonuclear smoke devil").stream().anyMatch(f -> f.getId().startsWith("smoke-devil-")));
         assertFalse(facts("Thermonuclear smoke devil").stream().anyMatch(f -> f.getAppliesTo()==AccessRequirement.AppliesTo.PROTECTION));
         for (String other : List.of("Guardian Drake","Choke devil","Cockathrice","Ancient Wyvern"))
-            assertTrue(other, facts(other).isEmpty());
+            assertTrue(other, facts(other).stream().allMatch(AccessRequirement::isSpawnContext));
     }
 
     @Test public void basementUnlockRequiresOneVerifiedLocationAndExactVersion()
@@ -203,7 +203,7 @@ public class SlayerScopeTest
         assertFalse(facts("Basilisk Knight").stream().anyMatch(f -> f.getId().equals("basilisk-slayer") || f.getId().equals("basilisk-protection")));
         for (String relative : List.of("King kurask", "Deviant spectre", "Spiked turoth"))
         {
-            assertTrue(relative, facts(relative).isEmpty());
+            assertTrue(relative, facts(relative).stream().allMatch(AccessRequirement::isSpawnContext));
         }
     }
 
@@ -225,6 +225,6 @@ public class SlayerScopeTest
             assertEquals(1,facts(name).size());
             assertEquals("Slayer",facts(name).get(0).getSkill());
         }
-        assertTrue(facts("Giant rockslug").isEmpty());
+        assertTrue(facts("Giant rockslug").stream().allMatch(AccessRequirement::isSpawnContext));
     }
 }

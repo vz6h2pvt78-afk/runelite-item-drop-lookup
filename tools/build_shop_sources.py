@@ -533,6 +533,9 @@ def build_notes(stock: str, restock: str, members: bool, has_coin_price: bool) -
 
 def parse_shop_page(title: str, wikitext: str, html: str) -> list:
     """Build source rows from the rendered store table; location/members from wikitext."""
+    # Recovery of previously owned items is not an acquisition route.
+    if title.casefold() == "lost property shop" or title.casefold().startswith("lost property shop ("):
+        return []
     location = extract_location(wikitext)
     members = is_members_shop(wikitext)
     source_type = classify_source_type(title)

@@ -1,0 +1,403 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 571380,
+        "ns": 0,
+        "title": "Famished shark",
+        "revisions": [
+          {
+            "revid": 15204734,
+            "parentid": 15200599,
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "content": "{{Sailing Beta Content}}\n{{Switch infobox\n|text1 = In combat\n|item1 =\n{{Infobox Monster\n|name = Famished shark\n|image = [[File:Famished shark.png|250px]]\n|release = [[20 March]] [[2025]]\n|update = Sailing Alpha Live Now!\n|members = Yes\n|combat = 16\n|size = 2\n|examine = A very hungry looking predator of the sea.\n|xpbonus = \n|max hit = 2\n|aggressive = No\n|poisonous = No\n|attack style = [[Slash]]\n|attack speed = 4\n|hitpoints = 15\n|att = 30\n|str = 10\n|def = 0\n|mage = 1\n|range = 0\n|attbns = 0\n|strbns = 0\n|amagic = 0\n|mbns = 0\n|arange = 0\n|rngbns = 0\n|dstab = 0\n|dslash = 0\n|dcrush = 0\n|dmagic = 0\n|dlight = 30\n|dstandard = 30\n|dheavy = 10\n|poisonresistance = 0\n|venomresistance = 0\n|id = beta14455\n|leagueRegion = N/A\n}}\n|text2 = Defeated\n|item2 =\n{{Infobox NPC\n|name = Famished shark\n|image = [[File:Famished shark (defeated).png|250px]]\n|release = [[20 March]] [[2025]]\n|update = Sailing Alpha Live Now!\n|level = 16\n|members = Yes\n|location = \n|options = Harvest\n|examine = A very hungry looking predator of the sea.\n|map = No\n|id = beta14456\n|leagueRegion = No\n}}\n}}\n'''Famished shark''' is a sea monster which the player may be assigned to kill as a [[bounty task]].\n\n==Location==\n{{LocTableHead}}\n{{LocLine\n|Name = Famished shark\n|location = [[Bay of Sarim]]\n|levels = 16\n|members = Yes\n|spawns = 5\n|mapID = -2\n|x:3025,y:3131\n|mtype = square\n|leagueRegion = N/A\n}}\n{{LocTableBottom}}\n\n==Drops==\n{{DropLogProject|kills=8662}}\n\n===100%===\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Bones|quantity=1|rarity=Always}}\n{{DropsTableBottom}}\n\n===Weapons and armour===\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Adamant longsword|quantity=1|rarity=2/18}}\n{{DropsLine|name=Rune med helm|quantity=1|rarity=2/18}}\n{{DropsTableBottom}}\n\n===Resources===\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Coins|quantity=1000-2500|rarity=2/18}}\n{{DropsLine|name=Oak plank|quantity=3 (noted)|rarity=2/18}}\n{{DropsLine|name=Teak plank|quantity=4 (noted)|rarity=2/18}}\n{{DropsLine|name=Raw tuna|quantity=1|rarity=2/18}}\n{{DropsLine|name=Raw swordfish|quantity=1|rarity=2/18}}\n{{DropsLine|name=Raw seal meat|quantity=1|rarity=1/18|gemw=no}}\n{{DropsTableBottom}}\n\n===Herbs===\n{{HerbDropTableInfo|2/18}}\n{{DropsTableHead|bucket=no}}\n{{HerbDropLines|2/18}}\n{{DropsTableBottom}}\n\n===Gem drop table===\n{{GemDropTable|1/18|naturetalisman=yes|bucket=no}}\n\n===Tertiary===\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Famished shark fin|quantity=1|rarity=1/3|approx=yes|raritynotes={{Refn|group=d|Only dropped while on a famished shark [[bounty task]].}}|gemw=no}}\n{{DropsTableBottom}}\n{{Reflist|group=d}}\n\n{{Sailing pre-release content}}"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 571381,
+        "ns": 0,
+        "title": "Crandor shark",
+        "revisions": [
+          {
+            "revid": 15204735,
+            "parentid": 15200600,
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "content": "{{Sailing Beta Content}}\n{{Switch infobox\n|text1 = In combat\n|item1 =\n{{Infobox Monster\n|name = Crandor shark\n|image = [[File:Crandor shark.png|250px]]\n|release = [[20 March]] [[2025]]\n|update = Sailing Alpha Live Now!\n|members = Yes\n|combat = 31\n|size = 2\n|examine = Picking up the scraps left behind by Elvarg.\n|xpbonus = \n|max hit = 3\n|aggressive = \n|poisonous = \n|attack style = [[Slash]]\n|attack speed = 4\n|hitpoints = 35\n|att = 50\n|str = 20\n|def = 0\n|mage = 1\n|range = 0\n|attbns = 0\n|strbns = 0\n|amagic = 0\n|mbns = 0\n|arange = 0\n|rngbns = 0\n|dstab = 0\n|dslash = 0\n|dcrush = 0\n|dmagic = 0\n|dlight = 40\n|dstandard = 40\n|dheavy = 15\n|poisonresistance = 0\n|venomresistance = 0\n|id = beta14457\n|leagueRegion = N/A\n}}\n|text2 = Defeated\n|item2 =\n{{Infobox NPC\n|name = Crandor shark\n|image = [[File:Crandor shark (defeated).png|250px]]\n|release = [[20 March]] [[2025]]\n|update = Sailing Alpha Live Now!\n|level = 31\n|members = Yes\n|location = \n|options = Harvest\n|examine = Picking up the scraps left behind by Elvarg.\n|map = No\n|id = beta14458\n|leagueRegion = No\n}}\n}}\n'''Crandor sharks''' are sea monsters which which the player may be assigned to kill as a [[bounty task]].\n\n==Location==\n{{LocTableHead}}\n{{LocLine\n|Name = Crandor shark\n|location = [[Rimmington Strait]]\n|levels = 31\n|members = Yes\n|spawns = 6\n|mapID = -2\n|x:2858,y:3230.5|\n|mtype = square\n|leagueRegion = N/A\n}}\n{{LocTableBottom}}\n\n==Drops==\n{{DropLogProject|kills=8662}}\n\n===100%===\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Bones|quantity=1|rarity=Always}}\n{{DropsTableBottom}}\n\n===Weapons and armour===\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Adamant longsword|quantity=1|rarity=2/18}}\n{{DropsLine|name=Rune med helm|quantity=1|rarity=2/18}}\n{{DropsTableBottom}}\n\n===Resources===\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Coins|quantity=1000-2500|rarity=2/18}}\n{{DropsLine|name=Oak plank|quantity=3 (noted)|rarity=2/18}}\n{{DropsLine|name=Teak plank|quantity=4 (noted)|rarity=2/18}}\n{{DropsLine|name=Raw tuna|quantity=1|rarity=2/18}}\n{{DropsLine|name=Raw swordfish|quantity=1|rarity=2/18}}\n{{DropsLine|name=Raw seal meat|quantity=1|rarity=1/18|gemw=no}}\n{{DropsTableBottom}}\n\n===Herbs===\n{{HerbDropTableInfo|2/18}}\n{{DropsTableHead|bucket=no}}\n{{HerbDropLines|2/18}}\n{{DropsTableBottom}}\n\n===Gem drop table===\n{{GemDropTable|1/18|naturetalisman=yes|bucket=no}}\n\n===Tertiary===\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Crandor shark fin|quantity=1|rarity=|raritynotes={{Refn|group=d|Only dropped while on a Crandor shark [[bounty task]].}}|gemw=no}}\n{{DropsTableBottom}}\n{{Reflist|group=d}}\n\n{{Sailing pre-release content}}"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 571382,
+        "ns": 0,
+        "title": "Karamjan tiger shark",
+        "revisions": [
+          {
+            "revid": 15204733,
+            "parentid": 15200601,
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "content": "{{Sailing Beta Content}}\n{{Switch infobox\n|text1 = In combat\n|item1 =\n{{Infobox Monster\n|name = Karamjan tiger shark\n|image = [[File:Karamjan tiger shark.png|250px]]\n|release = [[20 March]] [[2025]]\n|update = Sailing Alpha Live Now!\n|members = Yes\n|combat = 25\n|size = 2\n|examine = The last thing you see before being attacked is a large toothy grin.\n|xpbonus = \n|max hit = 3\n|aggressive = \n|poisonous = \n|attack style = [[Slash]]\n|attack speed = 4\n|hitpoints = 25\n|att = 40\n|str = 20\n|def = 0\n|mage = 1\n|range = 0\n|attbns = 0\n|strbns = 0\n|amagic = 0\n|mbns = 0\n|arange = 0\n|rngbns = 0\n|dstab = 0\n|dslash = 0\n|dcrush = 0\n|dmagic = 0\n|dlight = 40\n|dstandard = 40\n|dheavy = 15\n|poisonresistance = 0\n|venomresistance = 0\n|id = beta14459\n|leagueRegion = N/A\n}}\n|text2 = Defeated\n|item2 =\n{{Infobox NPC\n|name = Karamjan tiger shark\n|image = [[File:Karamjan tiger shark (defeated).png|250px]]\n|release = [[20 March]] [[2025]]\n|update = Sailing Alpha Live Now!\n|level = 21\n|members = Yes\n|location = \n|options = Harvest\n|examine = The last thing you see before being attacked is a large toothy grin.\n|map = No\n|id = beta14460\n|leagueRegion = No\n}}\n}}\n'''Karamjan tiger sharks''' are a type of shark found off the coast of the [[Kharazi Jungle]], north-west of [[The Storm Tempor]]. The player may be assigned to kill them as a [[bounty task]].\n\n==Location==\n{{LocTableHead}}\n{{LocLine\n|Name = Karamjan tiger shark\n|location = [[The Storm Tempor]]\n|levels = 25\n|members = Yes\n|spawns = 6\n|mapID = -2\n|x:2985,y:2940|\n|mtype = square\n|leagueRegion = N/A\n}}\n{{LocTableBottom}}\n\n==Drops==\n{{DropLogProject|kills=8662}}\n\n===100%===\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Bones|quantity=1|rarity=Always}}\n{{DropsTableBottom}}\n\n===Weapons and armour===\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Adamant longsword|quantity=1|rarity=2/18}}\n{{DropsLine|name=Rune med helm|quantity=1|rarity=2/18}}\n{{DropsTableBottom}}\n\n===Resources===\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Coins|quantity=1000-2500|rarity=2/18}}\n{{DropsLine|name=Oak plank|quantity=3 (noted)|rarity=2/18}}\n{{DropsLine|name=Teak plank|quantity=4 (noted)|rarity=2/18}}\n{{DropsLine|name=Raw tuna|quantity=1|rarity=2/18}}\n{{DropsLine|name=Raw swordfish|quantity=1|rarity=2/18}}\n{{DropsLine|name=Raw seal meat|quantity=1|rarity=1/18|gemw=no}}\n{{DropsTableBottom}}\n\n===Herbs===\n{{HerbDropTableInfo|2/18}}\n{{DropsTableHead|bucket=no}}\n{{HerbDropLines|2/18}}\n{{DropsTableBottom}}\n\n===Gem drop table===\n{{GemDropTable|1/18|naturetalisman=yes|bucket=no}}\n\n===Tertiary===\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Shark jaw (Sailing alpha)|quantity=1|rarity=|raritynotes={{Refn|group=d|name=bounty|Only dropped while on a Karamjan tiger shark [[bounty task]].}}|gemw=no}}\n{{DropsLine|name=Karamjan tiger shark fin|quantity=1|rarity=|raritynotes={{Refn|group=d|name=bounty}}|gemw=no}}\n{{DropsTableBottom}}\n{{Reflist|group=d}}\n\n==Trivia==\n*The shark's combat level drops from 25 to 21 when it dies.\n\n{{Sailing pre-release content}}"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 571384,
+        "ns": 0,
+        "title": "Baby sea kraken",
+        "revisions": [
+          {
+            "revid": 15392089,
+            "parentid": 15200603,
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "content": "{{Sailing Beta Content}}\n{{Switch infobox\n|text1 = In combat\n|item1 =\n{{Infobox Monster\n|name = Baby sea kraken\n|image = [[File:Baby sea kraken.png|250px]]\n|release = [[20 March]] [[2025]]\n|update = Sailing Alpha Live Now!\n|members = Yes\n|combat = 60\n|size = 1\n|examine = <nowiki>*</nowiki>whispers*The seas are not lackin' kraken.\n|xpbonus = \n|max hit = 7\n|aggressive = No\n|poisonous = No\n|attack style = [[Magic]]\n|attack speed = 5\n|hitpoints = 50\n|att = 1\n|str = 1\n|def = 75\n|mage = 60\n|range = 1\n|attbns = 0\n|strbns = 0\n|amagic = 0\n|mbns = 0\n|arange = 0\n|rngbns = 0\n|dstab = 0\n|dslash = 0\n|dcrush = 0\n|dmagic = -63\n|dlight = 40\n|dstandard = 50\n|dheavy = 0\n|poisonresistance = 0\n|venomresistance = 0\n|id = beta14465\n|leagueRegion = N/A\n}}\n|text2 = Defeated\n|item2 =\n{{Infobox NPC\n|name = Baby sea kraken\n|image = [[File:Baby sea kraken (defeated).png|250px]]\n|release = [[20 March]] [[2025]]\n|update = Sailing Alpha Live Now!\n|level = 60\n|members = Yes\n|location = \n|options = Harvest\n|examine = <nowiki>*</nowiki>whispers*The seas are now lackin' kraken.\n|map = No\n|id = beta14466\n|leagueRegion = No\n}}\n}}\n'''Baby sea kraken''' is a sea monster.\n\n==Drops==\n{{DropLogProject|kills=1285}}\n\n===100%===\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Bones|quantity=1|rarity=Always}}\n{{DropsTableBottom}}\n\n===Weapons and armour===\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Staff of water|quantity=1|rarity=3/44|approx=yes}}\n{{DropsLine|name=Mithril spear|quantity=1|rarity=4/44|approx=yes}}\n{{DropsLine|name=Adamant shortsword|quantity=1|rarity=3/44|approx=yes}}\n{{DropsLine|name=Water battlestaff|quantity=1|rarity=1/44|approx=yes}}\n{{DropsLine|name=Rune med helm|quantity=1|rarity=1/44|approx=yes}}\n{{DropsTableBottom}}\n\n===Runes===\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Fire rune|quantity=30-80|rarity=5/44|approx=yes}}\n{{DropsLine|name=Air rune|quantity=30-80|rarity=2/44|approx=yes}}\n{{DropsLine|name=Water rune|quantity=30-80|rarity=2/44|approx=yes}}\n{{DropsLine|name=Chaos rune|quantity=10-40|rarity=2/44|approx=yes}}\n{{DropsTableBottom}}\n\n===Resources===\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Raw tuna|quantity=5 (noted)|rarity=3/44|approx=yes}}\n{{DropsLine|name=Seaweed|quantity=5-10 (noted)|rarity=2/44|approx=yes}}\n{{DropsLine|name=Superantipoison(3)|quantity=2 (noted)|rarity=2/44|approx=yes}}\n{{DropsLine|name=Swamp tar|quantity=10-20|rarity=3/44|approx=yes}}\n{{DropsLine|name=Water orb|quantity=1|rarity=1/44|approx=yes}}\n{{DropsLine|name=Water talisman|quantity=1|rarity=1/44|approx=yes}}\n{{DropsTableBottom}}\n\n===Herbs===\n{{HerbDropTableInfo|2/44}}\n{{DropsTableHead|bucket=no}}\n{{HerbDropLines|2/44}}\n{{DropsTableBottom}}\n\n===Other===\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Coins|quantity=100-500|rarity=5/44|approx=yes}}\n{{DropsLine|name=Old boot|quantity=1|rarity=1/44|approx=yes}}\n{{DropsTableBottom}}\n\n===Gem drop table===\n{{GemDropTable|1/44|naturetalisman=yes|bucket=no}}\n\n===Tertiary===\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Baby kraken head|quantity=1|rarity=|raritynotes=<ref group=d name=bounty>Only dropped when on a [[bounty task]].</ref>|gemw=no}}\n{{DropsLine|name=Baby sea kraken tentacle|quantity=1|rarity=|raritynotes=<ref group=d name=bounty />|gemw=no}}\n{{DropsLine|name=Baby sea kraken blood|quantity=1|rarity=|raritynotes=<ref group=d name=bounty />|gemw=no}}\n{{DropsTableBottom}}\n{{Reflist|group=d}}\n\n{{Sailing pre-release content}}"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 571385,
+        "ns": 0,
+        "title": "Deep sea kraken",
+        "revisions": [
+          {
+            "revid": 15392087,
+            "parentid": 15204818,
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "content": "{{Sailing Beta Content}}\n{{Switch infobox\n|text1 = In combat\n|item1 =\n{{Infobox Monster\n|bucket = no\n|name = Deep sea kraken\n|image = [[File:Deep sea kraken.png|250px]]\n|release = [[20 March]] [[2025]]\n|update = Sailing Alpha Live Now!\n|members = Yes\n|combat = 155\n|size = 1\n|examine = You never know what might be lurking in the deep seas.\n|xpbonus = \n|max hit = \n|aggressive = \n|poisonous = \n|attack style = \n|attack speed = \n|hitpoints = 185\n|att = \n|str = \n|def = 115\n|mage = 165\n|range = \n|attbns = \n|strbns = \n|amagic = \n|mbns = \n|arange = \n|rngbns = \n|dstab = \n|dslash = \n|dcrush = \n|dmagic = \n|dlight = \n|dstandard = \n|dheavy = \n|poisonresistance = \n|venomresistance = \n|id = beta14467\n|leagueRegion = N/A\n}}\n|text2 = Defeated\n|item2 =\n{{Infobox NPC\n|bucket = no\n|name = Deep sea kraken\n|image = [[File:Deep sea kraken (defeated).png|250px]]\n|release = [[20 March]] [[2025]]\n|update = Sailing Alpha Live Now!\n|level = 155\n|members = Yes\n|location = \n|options = Harvest\n|examine = You never know what might be lurking in the deep seas.\n|map = No\n|id = beta14468\n|leagueRegion = No\n}}\n}}\n'''Deep sea kraken''' was a sea monster in the [[June 2025 Sailing Beta]].\n\n==Drops==\n{{DropLogProject|kills=1285}}\n\n===100%===\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Bones|quantity=1|rarity=Always}}\n{{DropsTableBottom}}\n\n===Weapons and armour===\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Staff of water|quantity=1|rarity=3/44|approx=yes}}\n{{DropsLine|name=Mithril spear|quantity=1|rarity=4/44|approx=yes}}\n{{DropsLine|name=Adamant shortsword|quantity=1|rarity=3/44|approx=yes}}\n{{DropsLine|name=Water battlestaff|quantity=1|rarity=1/44|approx=yes}}\n{{DropsLine|name=Rune med helm|quantity=1|rarity=1/44|approx=yes}}\n{{DropsTableBottom}}\n\n===Runes===\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Fire rune|quantity=30-80|rarity=5/44|approx=yes}}\n{{DropsLine|name=Air rune|quantity=30-80|rarity=2/44|approx=yes}}\n{{DropsLine|name=Water rune|quantity=30-80|rarity=2/44|approx=yes}}\n{{DropsLine|name=Chaos rune|quantity=10-40|rarity=2/44|approx=yes}}\n{{DropsTableBottom}}\n\n===Resources===\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Raw tuna|quantity=5 (noted)|rarity=3/44|approx=yes}}\n{{DropsLine|name=Seaweed|quantity=5-10 (noted)|rarity=2/44|approx=yes}}\n{{DropsLine|name=Superantipoison(3)|quantity=2 (noted)|rarity=2/44|approx=yes}}\n{{DropsLine|name=Swamp tar|quantity=10-20|rarity=3/44|approx=yes}}\n{{DropsLine|name=Water orb|quantity=1|rarity=1/44|approx=yes}}\n{{DropsLine|name=Water talisman|quantity=1|rarity=1/44|approx=yes}}\n{{DropsTableBottom}}\n\n===Herbs===\n{{HerbDropTableInfo|2/44}}\n{{DropsTableHead|bucket=no}}\n{{HerbDropLines|2/44}}\n{{DropsTableBottom}}\n\n===Other===\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Coins|quantity=100-500|rarity=5/44|approx=yes}}\n{{DropsLine|name=Old boot|quantity=1|rarity=1/44|approx=yes}}\n{{DropsTableBottom}}\n\n===Gem drop table===\n{{GemDropTable|1/44|naturetalisman=yes|bucket=no}}\n\n===Tertiary===\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Deep sea kraken tentacle|quantity=1|rarity=|raritynotes=<ref group=d name=bounty>Only dropped when on a [[bounty task]].</ref>|gemw=no}}\n{{DropsTableBottom}}\n{{Reflist|group=d}}\n\n{{Sailing pre-release content}}"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 571387,
+        "ns": 0,
+        "title": "Sea monodon",
+        "revisions": [
+          {
+            "revid": 15204819,
+            "parentid": 15200606,
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "content": "{{Sailing Beta Content|alpha}}\n{{Switch infobox\n|text1 = In combat\n|item1 =\n{{Infobox Monster\n|name = Sea monodon\n|image = [[File:Sea monodon.png|250px]]\n|release = [[20 March]] [[2025]]\n|update = Sailing Alpha Live Now!\n|members = Yes\n|combat = 196\n|size = 3\n|examine = Better watch out for that horn!\n|xpbonus = \n|max hit = \n|aggressive = \n|poisonous = \n|attack style = \n|attack speed = \n|hitpoints = 360\n|att = 50\n|str = \n|def = 100\n|mage = \n|range = 25\n|attbns = \n|strbns = \n|amagic = \n|mbns = \n|arange = \n|rngbns = \n|dstab = \n|dslash = \n|dcrush = \n|dmagic = \n|dlight = \n|dstandard = \n|dheavy = \n|poisonresistance = \n|venomresistance = \n|id = beta14471\n|leagueRegion = N/A\n}}\n|text2 = Defeated\n|item2 =\n{{Infobox NPC\n|name = Sea monodon\n|image = [[File:Sea monodon (defeated).png|250px]]\n|release = [[20 March]] [[2025]]\n|update = Sailing Alpha Live Now!\n|level = 196\n|members = Yes\n|location = \n|options = Harvest\n|examine = Better watch out for that horn!\n|map = No\n|id = beta14472\n|leagueRegion = No\n}}\n}}\n'''Sea monodons''' are monsters in the [[March 2025 Sailing Alpha|Sailing alpha]], intended to be killed via naval combat as part of [[Bounty tasks]] (unavailable in the alpha) through which they will drop a specific item, similar to Hunter rumours.\n\n==Location==\n{{LocTableHead}}\n{{LocLine\n|Name = Sea monodon\n|location = [[The Unquiet Ocean (Sailing alpha)|The Unquiet Ocean]]\n|levels = 196\n|members = Yes\n|spawns = 6\n|mapID = -2\n|x:2895,y:2570|\n|mtype = square\n|r=20\n|leagueRegion = N/A\n}}\n{{LocTableBottom}}\n\n\n==Drops==\n{{DropLogProject|kills=2443}}\n\n===100%===\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Monodon bones|quantity=1|rarity=Always}}\n{{DropsTableBottom}}\n\n===Resources===\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Emerald|quantity=2-4 (noted)|rarity=5/42|approx=yes}}\n{{DropsLine|name=Giant seaweed|quantity=2-5 (noted)|rarity=4/42|approx=yes}}\n{{DropsLine|name=Sapphire|quantity=2-4 (noted)|rarity=4/42|approx=yes}}\n{{DropsLine|name=Seaweed|quantity=3-7 (noted)|rarity=2/42|approx=yes}}\n{{DropsTableBottom}}\n\n===Seeds===\n{{UncommonSeedDropTableInfo|~11/42 (26%)}}\n{{DropsTableHead|bucket=no}}\n{{UncommonSeedDropLines|11/42}}\n{{DropsTableBottom}}\n\n===High level herbs===\n''There is a ~8/42 (19%) chance to receive a high level herb.''\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Grimy kwuarm|quantity=1|rarity=20/315|approx=yes}}\n{{DropsLine|name=Grimy cadantine|quantity=1|rarity=16/315|approx=yes}}\n{{DropsLine|name=Grimy dwarf weed|quantity=1|rarity=12/315|approx=yes}}\n{{DropsLine|name=Grimy lantadyme|quantity=1|rarity=12/315|approx=yes}}\n{{DropsTableBottom}}\n\n===Herb drop table===\n''There is a ~3/42 (7.1%) chance to roll once on the herb drop table, and a ~3/42 chance to roll twice.''\n{{DropsTableHead|bucket=no}}\n{{HerbDropLines|6/42|rolls=1.5}}\n{{DropsTableBottom}}\n\n===Gem drop table===\n{{GemDropTable|2/42|naturetalisman=yes|bucket=no}}\n\n===Tertiary===\n{{DropsTableHead|bucket=no}}\n{{DropsLineSkill|name=Sea monodon horn|quantity=|rarity=|skill=Sailing}}\n{{DropsTableBottom}}\n\n{{Sailing pre-release content}}"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 571388,
+        "ns": 0,
+        "title": "Catherby monodon",
+        "revisions": [
+          {
+            "revid": 15200607,
+            "parentid": 15197369,
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "content": "{{Sailing Beta Content}}\n{{Switch infobox\n|text1 = In combat\n|item1 =\n{{Infobox Monster\n|name = Catherby monodon\n|image = [[File:Catherby monodon.png|280px]]\n|release = [[20 March]] [[2025]]\n|update = Sailing Alpha Live Now!\n|members = Yes\n|combat = 41\n|size = 3\n|examine = Annoying fishermen is what I do best.\n|xpbonus = \n|max hit = 4\n|aggressive = \n|poisonous = \n|attack style = [[Ranged]]\n|attack speed = 5\n|hitpoints = 40\n|att = 1\n|str = 1\n|def = 30\n|mage = 1\n|range = 50\n|attbns = 0\n|strbns = 0\n|amagic = 0\n|mbns = 0\n|arange = 0\n|rngbns = 0\n|dstab = 0\n|dslash = 0\n|dcrush = 50\n|dmagic = 0\n|dlight = 20\n|dstandard = 20\n|dheavy = 20\n|poisonresistance = 0\n|venomresistance = 0\n|id = beta15059\n|leagueRegion = N/A\n}}\n|text2 = Defeated\n|item2 =\n{{Infobox NPC\n|name = Catherby monodon\n|image = [[File: Catherby monodon (defeated).png|250px]]\n|release = [[20 March]] [[2025]]\n|update = Sailing Alpha Live Now!\n|level = 41\n|members = Yes\n|location = \n|options = Harvest\n|examine = Annoying fishermen is what I do best.\n|map = No\n|id = beta15060\n|leagueRegion = No\n}}\n}}\n'''Catherby monodons''' are monsters in the [[March 2025 Sailing Alpha|Sailing alpha]], intended to be killed via naval combat as part of [[Bounty tasks]] (unavailable in the alpha) through which it will drop a specific item, similar to Hunter rumours.\n\n==Location==\n{{LocTableHead}}\n{{LocLine\n|Name = Catherby monodon\n|location = [[Catherby Inlet]]\n|levels = 41\n|members = Yes\n|spawns = 5\n|mapID = -2\n|x:2861,y:3403\n|mtype = square\n|leagueRegion = N/A\n}}\n{{LocTableBottom}}\n\n==Drops==\n{{DropLogProject|kills=2443}}\n\n===100%===\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Monodon bones|quantity=1|rarity=Always}}\n{{DropsTableBottom}}\n\n===Resources===\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Emerald|quantity=2-4 (noted)|rarity=5/42|approx=yes}}\n{{DropsLine|name=Giant seaweed|quantity=2-5 (noted)|rarity=4/42|approx=yes}}\n{{DropsLine|name=Sapphire|quantity=2-4 (noted)|rarity=4/42|approx=yes}}\n{{DropsLine|name=Seaweed|quantity=3-7 (noted)|rarity=2/42|approx=yes}}\n{{DropsTableBottom}}\n\n===Seeds===\n{{UncommonSeedDropTableInfo|~11/42 (26%)}}\n{{DropsTableHead|bucket=no}}\n{{UncommonSeedDropLines|11/42}}\n{{DropsTableBottom}}\n\n===High level herbs===\n''There is a ~8/42 (19%) chance to receive a high level herb.''\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Grimy kwuarm|quantity=1|rarity=20/315|approx=yes}}\n{{DropsLine|name=Grimy cadantine|quantity=1|rarity=16/315|approx=yes}}\n{{DropsLine|name=Grimy dwarf weed|quantity=1|rarity=12/315|approx=yes}}\n{{DropsLine|name=Grimy lantadyme|quantity=1|rarity=12/315|approx=yes}}\n{{DropsTableBottom}}\n\n===Herb drop table===\n''There is a ~3/42 (7.1%) chance to roll once on the herb drop table, and a ~3/42 chance to roll twice.''\n{{DropsTableHead|bucket=no}}\n{{HerbDropLines|6/42|rolls=1.5}}\n{{DropsTableBottom}}\n\n===Gem drop table===\n{{GemDropTable|2/42|naturetalisman=yes|bucket=no}}\n\n===Tertiary===\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Pristine monodon horn|quantity=1|rarity=}}\n{{DropsLineReward|name=Broken monodon horn#Catherby|alt=Broken monodon horn (Catherby)|quantity=1|rarity=}}\n{{DropsTableBottom}}\n\n{{Sailing pre-release content}}"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 571389,
+        "ns": 0,
+        "title": "Ogre monodon",
+        "revisions": [
+          {
+            "revid": 15200608,
+            "parentid": 15197370,
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "content": "{{Sailing Beta Content|alpha}}\n{{Switch infobox\n|text1 = In combat\n|item1 =\n{{Infobox Monster\n|name = Ogre monodon\n|image = [[File:Ogre monodon.png|290px]]\n|release = [[20 March]] [[2025]]\n|update = Sailing Alpha Live Now!\n|members = Yes\n|combat = 79\n|size = 3\n|examine = Call me Ned but this creature is a worthy hunt.\n|xpbonus = \n|max hit = 8\n|aggressive = \n|poisonous = \n|attack style = [[Ranged]]\n|attack speed = 5\n|hitpoints = 150\n|att = 1\n|str = 1\n|def = 30\n|mage = 1\n|range = 70\n|attbns = 0\n|strbns = 0\n|amagic = 0\n|mbns = 0\n|arange = 0\n|rngbns = 0\n|dstab = 0\n|dslash = 0\n|dcrush = 50\n|dmagic = 0\n|dlight = 20\n|dstandard = 20\n|dheavy = 20\n|poisonresistance = 0\n|venomresistance = 0\n|id = beta15061\n|leagueRegion = N/A\n}}\n|text2 = Defeated\n|item2 =\n{{Infobox NPC\n|name = Ogre monodon\n|image = [[File: Ogre monodon (defeated).png|250px]]\n|release = [[20 March]] [[2025]]\n|update = Sailing Alpha Live Now!\n|level = 79\n|members = Yes\n|location = \n|options = Harvest\n|examine = Call me Ned but this creature is a worthy hunt.\n|map = No\n|id = beta15062\n|leagueRegion = No\n}}\n}}\n'''Ogre monodons''' are monsters in the [[March 2025 Sailing Alpha|Sailing alpha]], intended to be killed via naval combat as part of [[Bounty tasks]] (unavailable in the alpha) through which it will drop a specific item, similar to Hunter rumours.\n\n==Location==\n{{LocTableHead}}\n{{LocLine\n|Name = Ogre monodon\n|location = [[Oo'glog Shore]]\n|levels = 79\n|members = Yes\n|spawns = 5\n|mapID = -2\n|x:2650,y:2916|\n|mtype = square\n|leagueRegion = N/A\n}}\n{{LocTableBottom}}\n\n==Drops==\n{{DropLogProject|kills=2443}}\n\n===100%===\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Monodon bones|quantity=1|rarity=Always}}\n{{DropsTableBottom}}\n\n===Resources===\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Emerald|quantity=2-4 (noted)|rarity=5/42|approx=yes}}\n{{DropsLine|name=Giant seaweed|quantity=2-5 (noted)|rarity=4/42|approx=yes}}\n{{DropsLine|name=Sapphire|quantity=2-4 (noted)|rarity=4/42|approx=yes}}\n{{DropsLine|name=Seaweed|quantity=3-7 (noted)|rarity=2/42|approx=yes}}\n{{DropsTableBottom}}\n\n===Seeds===\n{{UncommonSeedDropTableInfo|~11/42 (26%)}}\n{{DropsTableHead|bucket=no}}\n{{UncommonSeedDropLines|11/42}}\n{{DropsTableBottom}}\n\n===High level herbs===\n''There is a ~8/42 (19%) chance to receive a high level herb.''\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Grimy kwuarm|quantity=1|rarity=20/315|approx=yes}}\n{{DropsLine|name=Grimy cadantine|quantity=1|rarity=16/315|approx=yes}}\n{{DropsLine|name=Grimy dwarf weed|quantity=1|rarity=12/315|approx=yes}}\n{{DropsLine|name=Grimy lantadyme|quantity=1|rarity=12/315|approx=yes}}\n{{DropsTableBottom}}\n\n===Herb drop table===\n''There is a ~3/42 (7.1%) chance to roll once on the herb drop table, and a ~3/42 chance to roll twice.''\n{{DropsTableHead|bucket=no}}\n{{HerbDropLines|6/42|rolls=1.5}}\n{{DropsTableBottom}}\n\n===Gem drop table===\n{{GemDropTable|2/42|naturetalisman=yes|bucket=no}}\n\n===Tertiary===\n{{DropsTableHead|bucket=no}}\n{{DropsLineSkill|name=Ogre monodon horn|quantity=1|rarity=|skill=Sailing}}\n{{DropsLineReward|name=Broken monodon horn#Ogre|alt=Broken monodon horn (Ogre)|quantity=1|rarity=}}\n{{Ship combat}}\n\n{{Sailing pre-release content}}"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 571390,
+        "ns": 0,
+        "title": "Kharazi monodon",
+        "revisions": [
+          {
+            "revid": 15200609,
+            "parentid": 15197371,
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "content": "{{Sailing Beta Content|alpha}}\n{{Switch infobox\n|text1 = In combat\n|item1 =\n{{Infobox Monster\n|name = Kharazi monodon\n|image = [[File:Kharazi monodon.png|290px]]\n|release = [[20 March]] [[2025]]\n|update = Sailing Alpha Live Now!\n|members = Yes\n|combat = 64\n|size = 3\n|examine = A creature as mysterious as the jungle it is named after.\n|xpbonus = \n|max hit = 7\n|aggressive = \n|poisonous = \n|attack style = [[Ranged]]\n|attack speed = 5\n|hitpoints = 60\n|att = 1\n|str = 1\n|def = 70\n|mage = 1\n|range = 65\n|attbns = 0\n|strbns = 0\n|amagic = 0\n|mbns = 0\n|arange = 0\n|rngbns = 0\n|dstab = 0\n|dslash = 0\n|dcrush = 50\n|dmagic = 0\n|dlight = 20\n|dstandard = 20\n|dheavy = 20\n|poisonresistance = 0\n|venomresistance = 0\n|id = beta15063\n|leagueRegion = N/A\n}}\n|text2 = Defeated\n|item2 =\n{{Infobox NPC\n|name = Kharazi monodon\n|image = [[File: Kharazi monodon (defeated).png|250px]]\n|release = [[20 March]] [[2025]]\n|update = Sailing Alpha Live Now!\n|level = 64\n|members = Yes\n|location = \n|options = Harvest\n|examine = A creature as mysterious as the jungle it is named after.\n|map = No\n|id = beta15064\n|leagueRegion = No\n}}\n}}\n'''Kharazi monodon''' is a monster in the [[March 2025 Sailing Alpha|Sailing alpha]] found south off the coast of the [[Kharazi Jungle]], in the [[The Kharazi Strait]]. The Karamjan tiger shark are intended to be killed as part of [[Bounty tasks]] (unavailable in the alpha) through which it will drop a specific item, similar to Hunter rumours.\n\n==Location==\n{{LocTableHead}}\n{{LocLine\n|Name = Kharazi monodon\n|location = [[The Kharazi Strait]]\n|levels = 64\n|members = Yes\n|spawns = 6\n|mapID = -2\n|x:2920,y:2859|\n|mtype = square\n|leagueRegion = N/A\n}}\n{{LocTableBottom}}\n\n\n==Drops==\n{{DropLogProject|kills=2443}}\n\n===100%===\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Monodon bones|quantity=1|rarity=Always}}\n{{DropsTableBottom}}\n\n===Resources===\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Emerald|quantity=2-4 (noted)|rarity=5/42|approx=yes}}\n{{DropsLine|name=Giant seaweed|quantity=2-5 (noted)|rarity=4/42|approx=yes}}\n{{DropsLine|name=Sapphire|quantity=2-4 (noted)|rarity=4/42|approx=yes}}\n{{DropsLine|name=Seaweed|quantity=3-7 (noted)|rarity=2/42|approx=yes}}\n{{DropsTableBottom}}\n\n===Seeds===\n{{UncommonSeedDropTableInfo|~11/42 (26%)}}\n{{DropsTableHead|bucket=no}}\n{{UncommonSeedDropLines|11/42}}\n{{DropsTableBottom}}\n\n===High level herbs===\n''There is a ~8/42 (19%) chance to receive a high level herb.''\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Grimy kwuarm|quantity=1|rarity=20/315|approx=yes}}\n{{DropsLine|name=Grimy cadantine|quantity=1|rarity=16/315|approx=yes}}\n{{DropsLine|name=Grimy dwarf weed|quantity=1|rarity=12/315|approx=yes}}\n{{DropsLine|name=Grimy lantadyme|quantity=1|rarity=12/315|approx=yes}}\n{{DropsTableBottom}}\n\n===Herb drop table===\n''There is a ~3/42 (7.1%) chance to roll once on the herb drop table, and a ~3/42 chance to roll twice.''\n{{DropsTableHead|bucket=no}}\n{{HerbDropLines|6/42|rolls=1.5}}\n{{DropsTableBottom}}\n\n===Gem drop table===\n{{GemDropTable|2/42|naturetalisman=yes|bucket=no}}\n\n===Tertiary===\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Broken monodon horn#Kharazi|alt=Broken monodon horn (Kharazi)|quantity=1|rarity=}}\n{{DropsTableBottom}}\n\n{{Sailing pre-release content}}"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 571391,
+        "ns": 0,
+        "title": "Sea hawk",
+        "revisions": [
+          {
+            "revid": 15392091,
+            "parentid": 15200610,
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "content": "{{Sailing Beta Content}}\n{{Switch infobox\n|text1 = In combat\n|item1 =\n{{Infobox Monster\n|name = Sea hawk\n|image = [[File:Sea hawk.png|250px]]\n|release = [[20 March]] [[2025]]\n|update = Sailing Alpha Live Now!\n|members = Yes\n|combat = 59\n|size = 2\n|examine = A large and powerful bird of prey circling the oceans.\n|xpbonus = 0\n|max hit = 6\n|aggressive = No\n|poisonous = No\n|attack style = [[Stab]]\n|attack speed = 4\n|hitpoints = 80\n|att = 70\n|str = 50\n|def = 0\n|mage = 1\n|range = 0\n|attbns = 0\n|strbns = 0\n|amagic = 0\n|mbns = 0\n|arange = 0\n|rngbns = 0\n|dstab = 0\n|dslash = 0\n|dcrush = 0\n|dmagic = 0\n|dlight = 30\n|dstandard = 30\n|dheavy = 10\n|poisonresistance = 0\n|venomresistance = 0\n|id = beta14479\n|leagueRegion = N/A\n}}\n|text2 = Defeated\n|item2 =\n{{Infobox NPC\n|name = Sea hawk\n|image = [[File:Sea hawk (defeated).png|250px]]\n|release = [[20 March]] [[2025]]\n|update = Sailing Alpha Live Now!\n|level = 59\n|members = Yes\n|location = \n|options = Harvest\n|examine = A large and powerful bird of prey circling the oceans.\n|map = No\n|id = beta14480\n|leagueRegion = No\n}}\n}}\n'''Sea hawk''' is a monster encountered at sea.\n\n==Drops==\n{{DropLogProject|kills=1285}}\n\n===100%===\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Feather|quantity=1|rarity=Always}}\n{{DropsTableBottom}}\n\n===Weapons and armour===\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Staff of water|quantity=1|rarity=3/44|approx=yes}}\n{{DropsLine|name=Mithril spear|quantity=1|rarity=4/44|approx=yes}}\n{{DropsLine|name=Adamant shortsword|quantity=1|rarity=3/44|approx=yes}}\n{{DropsLine|name=Water battlestaff|quantity=1|rarity=1/44|approx=yes}}\n{{DropsLine|name=Rune med helm|quantity=1|rarity=1/44|approx=yes}}\n{{DropsTableBottom}}\n\n===Runes===\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Fire rune|quantity=30-80|rarity=5/44|approx=yes}}\n{{DropsLine|name=Air rune|quantity=30-80|rarity=2/44|approx=yes}}\n{{DropsLine|name=Water rune|quantity=30-80|rarity=2/44|approx=yes}}\n{{DropsLine|name=Chaos rune|quantity=10-40|rarity=2/44|approx=yes}}\n{{DropsTableBottom}}\n\n===Resources===\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Raw tuna|quantity=5 (noted)|rarity=3/44|approx=yes}}\n{{DropsLine|name=Seaweed|quantity=5-10 (noted)|rarity=2/44|approx=yes}}\n{{DropsLine|name=Superantipoison(3)|quantity=2 (noted)|rarity=2/44|approx=yes}}\n{{DropsLine|name=Swamp tar|quantity=10-20|rarity=3/44|approx=yes}}\n{{DropsLine|name=Water orb|quantity=1|rarity=1/44|approx=yes}}\n{{DropsLine|name=Water talisman|quantity=1|rarity=1/44|approx=yes}}\n{{DropsTableBottom}}\n\n===Herbs===\n{{HerbDropTableInfo|2/44}}\n{{DropsTableHead|bucket=no}}\n{{HerbDropLines|2/44}}\n{{DropsTableBottom}}\n\n===Other===\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Coins|quantity=100-500|rarity=5/44|approx=yes}}\n{{DropsLine|name=Old boot|quantity=1|rarity=1/44|approx=yes}}\n{{DropsTableBottom}}\n\n===Gem drop table===\n{{GemDropTable|1/44|naturetalisman=yes|bucket=no}}\n\n===Tertiary===\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Sea hawk feather|quantity=1|rarity=Always|raritynotes=<ref group=d>Only dropped when on a [[bounty task]].</ref>|gemw=no}}\n{{DropsTableBottom}}\n{{Reflist|group=d}}\n\n{{Sailing pre-release content}}"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 571525,
+        "ns": 0,
+        "title": "Baby kraken head",
+        "revisions": [
+          {
+            "revid": 15193063,
+            "parentid": 15159680,
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "content": "{{Sailing Beta Content|alpha}}\n{{Infobox Item\n|name = Baby kraken head\n|image = [[File:Baby kraken head.png]]\n|release = [[20 March]] [[2025]]\n|update = Sailing Alpha Live Now!\n|members = Yes\n|quest = No\n|tradeable = No\n|bankable = No\n|equipable = No\n|stackable = No\n|noteable = No\n|options = Drop\n|examine = The head of a baby sea kraken.\n|value = 1\n|weight = 1.285\n|id = beta31183\n}}\n[[File:Baby kraken head detail.png|130px|left]]\n'''Baby kraken head''' is an item in the [[March 2025 Sailing Alpha|Sailing alpha]].\n\n{{Sailing pre-release content}}"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 571527,
+        "ns": 0,
+        "title": "Baby sea kraken blood",
+        "revisions": [
+          {
+            "revid": 15193065,
+            "parentid": 15159684,
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "content": "{{Sailing Beta Content|alpha}}\n{{Infobox Item\n|name = Baby sea kraken blood\n|image = [[File:Baby sea kraken blood.png]]\n|release = [[20 March]] [[2025]]\n|update = Sailing Alpha Live Now!\n|members = Yes\n|quest = No\n|tradeable = No\n|bankable = No\n|equipable = No\n|stackable = No\n|noteable = No\n|options = Drop\n|examine = A bucket filled with baby sea kraken blood.\n|value = 1\n|weight = 1.285\n|id = beta31195\n}}\n[[File:Baby sea kraken blood detail.png|130px|left]]\n'''Baby sea kraken blood''' is an item in the [[March 2025 Sailing Alpha|Sailing alpha]].\n\n{{Sailing pre-release content}}"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 571528,
+        "ns": 0,
+        "title": "Baby sea kraken tentacle",
+        "revisions": [
+          {
+            "revid": 15193066,
+            "parentid": 15159685,
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "content": "{{Sailing Beta Content|alpha}}\n{{Infobox Item\n|name = Baby sea kraken tentacle\n|image = [[File:Baby sea kraken tentacle.png]]\n|release = [[20 March]] [[2025]]\n|update = Sailing Alpha Live Now!\n|members = Yes\n|quest = No\n|tradeable = No\n|bankable = No\n|equipable = No\n|stackable = No\n|noteable = No\n|options = Drop\n|examine = A tentacle from a baby sea kraken.\n|value = 1\n|weight = 1.285\n|id = beta31187\n}}\n[[File:Baby sea kraken tentacle detail.png|130px|left]]\n'''Baby sea kraken tentacle''' is an item in the [[March 2025 Sailing Alpha|Sailing alpha]].\n\n{{Sailing pre-release content}}"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 571566,
+        "ns": 0,
+        "title": "Crandor shark fin",
+        "revisions": [
+          {
+            "revid": 15193096,
+            "parentid": 15159712,
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "content": "{{Sailing Beta Content|alpha}}\n{{Infobox Item\n|name = Crandor shark fin\n|image = [[File:Crandor shark fin.png]]\n|release = [[20 March]] [[2025]]\n|update = Sailing Alpha Live Now!\n|members = Yes\n|quest = No\n|tradeable = No\n|bankable = No\n|equipable = No\n|stackable = No\n|noteable = No\n|options = Drop\n|examine = A fin from a Crandor shark.\n|value = 1\n|weight = 1.285\n|id = beta31175\n}}\n[[File:Crandor shark fin detail.png|130px|left]]\n'''Crandor shark fin''' is an item in the [[March 2025 Sailing Alpha|Sailing alpha]].\n\n{{Sailing pre-release content}}"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 571956,
+        "ns": 0,
+        "title": "Famished shark fin",
+        "revisions": [
+          {
+            "revid": 15204736,
+            "parentid": 15193107,
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "content": "{{Sailing Beta Content|Famished shark fin}}\n{{Infobox Item\n|name = Famished shark fin\n|image = [[File:Famished shark fin.png]]\n|release = [[20 March]] [[2025]]\n|update = Sailing Alpha Live Now!\n|members = Yes\n|quest = No\n|tradeable = No\n|bankable = No\n|equipable = No\n|stackable = No\n|noteable = No\n|options = Drop\n|examine = A fin from a famished shark.\n|value = 1\n|weight = 1.285\n|id = beta31791\n}}\n[[File:Famished shark fin detail.png|130px|left]]\n'''Famished shark fin''' is a crate of shark fins dropped by [[famished shark]]s that the player may be assigned to collect as part of a [[bounty task]].\n\n{{Sailing pre-release content}}"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 571981,
+        "ns": 0,
+        "title": "Karamjan tiger shark fin",
+        "revisions": [
+          {
+            "revid": 15193124,
+            "parentid": 15159771,
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "content": "{{Sailing Beta Content|alpha}}\n{{Infobox Item\n|name = Karamjan tiger shark fin\n|image = [[File:Karamjan tiger shark fin.png]]\n|release = [[20 March]] [[2025]]\n|update = Sailing Alpha Live Now!\n|members = Yes\n|quest = No\n|tradeable = No\n|bankable = No\n|equipable = No\n|stackable = No\n|noteable = No\n|options = Drop\n|examine = A fin from a karamjan tiger shark.\n|value = 1\n|weight = 1.285\n|id = beta31192\n}}\n[[File:Karamjan tiger shark fin detail.png|130px|left]]\n'''Karamjan tiger shark fin''' is an item in the [[March 2025 Sailing Alpha|Sailing alpha]].\n\n{{Sailing pre-release content}}"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 571994,
+        "ns": 0,
+        "title": "Monodon bones",
+        "revisions": [
+          {
+            "revid": 15193128,
+            "parentid": 15160227,
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "content": "{{Sailing Beta Content|alpha}}\n{{Infobox Item\n|name = Monodon bones\n|image = [[File:Monodon bones.png]]\n|release = [[20 March]] [[2025]]\n|update = Sailing Alpha Live Now!\n|members = Yes\n|quest = No\n|tradeable = Yes\n|bankable = Yes\n|equipable = No\n|stackable = No\n|noteable = Yes\n|options = Bury, Drop\n|examine = Ew it's an extremely large pile of bones.\n|value = 1\n|weight = 1.600\n|id = beta30922\n}}\n[[File:Monodon bones detail.png|130px|left]]\n'''Monodon bones''' were an item in the [[March 2025 Sailing Alpha]], harvested from the variants of monodon found throughout. Due to the restricted area of the Sailing alpha, and naval combat not yet being enabled, these bones were seemingly unobtainable through conventional means. They became obtainable during the [[June 2025 Sailing Beta]].\n\nMonodon bones gave 35 Prayer experience when buried. This could be increased to 105 XP by casting [[Sinister Offering]].\n\n==Prayer info==\n{{Prayer info\n|name = Monodon bones\n|level = 1\n|xp = 35\n|type = bone\n|ectofuntus = no\n|libation = no\n|bucket = no\n}}\n\n{{Sailing pre-release content}}"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 572008,
+        "ns": 0,
+        "title": "Pristine monodon horn",
+        "revisions": [
+          {
+            "revid": 15193138,
+            "parentid": 15160223,
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "content": "{{Sailing Beta Content|alpha}}\n{{Infobox Item\n|name = Pristine monodon horn\n|image = [[File:Pristine monodon horn.png]]\n|release = [[20 March]] [[2025]]\n|update = Sailing Alpha Live Now!\n|members = Yes\n|quest = No\n|tradeable = No\n|bankable = No\n|equipable = No\n|stackable = No\n|noteable = No\n|options = Drop\n|examine = The pristine horn of a Catherby monodon.\n|value = 1\n|weight = 1.285\n|id = beta31179\n}}\n[[File:Pristine monodon horn detail.png|130px|left]]\n'''Pristine monodon horns''' were dropped by [[Catherby monodon]]s while on [[bounty task]]s.\n\nWhile the horns appeared in the game cache during the [[March 2025 Sailing Alpha]], they were not obtainable until the [[June 2025 Sailing Beta]].\n\n{{Sailing pre-release content}}"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 572017,
+        "ns": 0,
+        "title": "Raw seal meat",
+        "revisions": [
+          {
+            "revid": 15259358,
+            "parentid": 15259357,
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "content": "{{Sailing Beta Content|alpha}}\n{{Infobox Item\n|name = Raw seal meat\n|image = [[File:Raw seal meat.png]]\n|release = [[20 March]] [[2025]]\n|update = Sailing Alpha Live Now!\n|members = No\n|quest = No\n|tradeable = Yes\n|bankable = Yes\n|equipable = No\n|stackable = No\n|noteable = Yes\n|options = Drop\n|examine = Meat with a surprisingly fishy smell emanating from it.\n|value = 1\n|weight = 0.425\n|id = beta31443\n}}\n[[File:Raw seal meat detail.png|130px|left]]\n'''Raw seal meat''' is an item in the [[March 2025 Sailing Alpha|Sailing alpha]]. It is rarely dropped by [[Shark (Sailing alpha)|sharks]], and is not able to be cooked.\n\n{{Sailing pre-release content}}"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 572037,
+        "ns": 0,
+        "title": "Sea hawk feather",
+        "revisions": [
+          {
+            "revid": 15193157,
+            "parentid": 15159812,
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "content": "{{Sailing Beta Content|alpha}}\n{{Infobox Item\n|name = Sea hawk feather\n|image = [[File:Sea hawk feather.png]]\n|release = [[20 March]] [[2025]]\n|update = Sailing Alpha Live Now!\n|members = Yes\n|quest = No\n|tradeable = No\n|bankable = No\n|equipable = No\n|stackable = Yes\n|noteable = No\n|options = Drop\n|examine = A feather from a sea hawk.\n|value = 1\n|weight = 1.285\n|id = beta31193\n}}\n[[File:Sea hawk feather detail.png|130px|left]]\n'''Sea hawk feather''' is an item in the [[March 2025 Sailing Alpha|Sailing alpha]].\n\n{{Sailing pre-release content}}"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 572408,
+        "ns": 0,
+        "title": "Deep sea kraken tentacle",
+        "revisions": [
+          {
+            "revid": 15193178,
+            "parentid": 15159741,
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "content": "{{Sailing Beta Content|alpha}}\n{{Infobox Item\n|name = Deep sea kraken tentacle\n|image = [[File:Deep sea kraken tentacle.png]]\n|release = [[20 March]] [[2025]]\n|update = Sailing Alpha Live Now!\n|members = Yes\n|quest = No\n|tradeable = No\n|bankable = No\n|equipable = No\n|stackable = No\n|noteable = No\n|options = Drop\n|examine = A tentacle from a deep sea kraken.\n|value = 1\n|weight = 1.285\n|id = beta31196\n}}\n[[File:Deep sea kraken tentacle detail.png|130px|left]]\n'''Deep sea kraken tentacle''' is an item in the [[March 2025 Sailing Alpha|Sailing alpha]].\n\n{{Sailing pre-release content}}"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 652800,
+        "ns": 0,
+        "title": "Shark jaw (Sailing alpha)",
+        "revisions": [
+          {
+            "revid": 15194401,
+            "parentid": 15174190,
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "content": "{{Sailing Beta Content|alpha}}\n{{Infobox Item\n|name = Shark jaw\n|image = [[File:Shark jaw (Sailing alpha).png]]\n|release = [[20 March]] [[2025]]\n|update = Sailing Alpha Live Now!\n|members = Yes\n|quest = No\n|tradeable = No\n|bankable = No\n|equipable = No\n|stackable = No\n|noteable = No\n|options = Drop\n|examine = A tiger shark jaw full of teeth. Perfect for a necklace.\n|value = 1\n|weight = 1.285\n|id = beta31176\n}}\n[[File:Shark jaw (Sailing alpha) detail.png|130px|left]]\n'''Shark jaw''' is an item in the [[June 2025 Sailing Beta|Sailing beta]], obtainable as a drop from [[Karamjan tiger shark|Karamjan tiger sharks]] while on the correct [[Bounty task]].\n\n== Trivia ==\n* Although this item was in the cache of the [[March 2025 Sailing Alpha|Sailing alpha]], it was not obtainable because  that alpha did not include ship combat.\n\n{{Sailing pre-release content}}"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

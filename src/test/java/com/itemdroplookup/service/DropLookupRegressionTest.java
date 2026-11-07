@@ -19,8 +19,8 @@ public class DropLookupRegressionTest
         assertEquals(34, service.searchByItemName("rune scim").size());
         assertEquals(6, service.searchByItemName("goblin mail").size());
         assertEquals(2, service.searchByItemName("abyssalwhip").size());
-        // 91 historical Bloodthirsty coin rows are intentionally excluded.
-        assertEquals(1689, service.searchByItemName("coins").size());
+        // Historical exclusions plus six Sailing prerelease coin rows are omitted.
+        assertEquals(1683, service.searchByItemName("coins").size());
     }
 
     @Test
