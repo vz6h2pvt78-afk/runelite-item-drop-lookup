@@ -101,7 +101,10 @@ public final class AcquisitionSourceRules
             "kharazi monodon",
             "ogre monodon",
             "sea hawk",
-            "sea monodon");
+            "sea monodon",
+            // Wiki move log 929420 proves this legacy title is Sailing alpha,
+            // revision 15226271, beta15039/beta15040; exact 13-row proof is pinned.
+            "shark (sailing)");
     private static final Set<String> SAILING_TEST_ITEMS = Set.of(
             "baby kraken head",
             "baby sea kraken blood",

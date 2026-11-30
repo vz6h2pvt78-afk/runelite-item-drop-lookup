@@ -19,8 +19,8 @@ public class DropLookupRegressionTest
         assertEquals(34, service.searchByItemName("rune scim").size());
         assertEquals(6, service.searchByItemName("goblin mail").size());
         assertEquals(2, service.searchByItemName("abyssalwhip").size());
-        // Historical exclusions plus six Sailing prerelease coin rows are omitted.
-        assertEquals(1683, service.searchByItemName("coins").size());
+        // Historical exclusions plus seven Sailing prerelease coin rows are omitted.
+        assertEquals(1682, service.searchByItemName("coins").size());
     }
 
     @Test

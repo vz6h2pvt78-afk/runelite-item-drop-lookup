@@ -57,7 +57,7 @@ public class ItemIconServiceTest
 
     @Test public void reviewedIdsNeverOverrideIndexedIdentityOrAmbiguity()
     {
-        assertEquals(Integer.valueOf(100), ItemIconService.exactId("Ent's roots",
+        assertNull(ItemIconService.exactId("Ent's roots",
                 Collections.singletonList(item(100, "Ent's roots"))));
         assertNull(ItemIconService.exactId("Ent's roots",
                 Arrays.asList(item(ItemID.MA2_GUTHIX_HEART, "Ent's roots"), item(100, "Ent's roots"))));
@@ -81,6 +81,11 @@ public class ItemIconServiceTest
                 java.util.Map.entry("Prayer enhance (+)(4)", 20972));
         expected.forEach((name,id) -> {
             assertEquals(name, id, ItemIconService.exactId(name, Collections.emptyList()));
+            assertNull(name, ItemIconService.exactId(name, Collections.singletonList(item(1, name))));
+            assertTrue(name, ItemIconService.acceptedDefinition(name, id, name, -1, -1));
+            assertFalse(name, ItemIconService.acceptedDefinition(name, 1, name, -1, -1));
+            assertFalse(name, ItemIconService.acceptedDefinition(name, id, name, 799, -1));
+            assertFalse(name, ItemIconService.acceptedDefinition(name, id, name, -1, 14401));
             assertNull(name, ItemIconService.exactId(name + " extra", Collections.emptyList()));
             assertFalse(ItemIconService.acceptedDefinition(name, name, 799, -1));
             assertFalse(ItemIconService.acceptedDefinition(name, name, -1, 14401));

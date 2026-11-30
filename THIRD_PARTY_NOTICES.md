@@ -1,5 +1,12 @@
 # Third-party notices
 
+The exact legacy source exclusion for Shark (Sailing) is supported by OSRS Wiki
+move log 929420 and the retained article revision:
+https://oldschool.runescape.wiki/w/Shark_(Sailing_alpha)?oldid=15226271.
+The evidence fixture in tools/fixtures/source_corrections/shark-alpha-title-review.json
+retains its source URL and raw-row fingerprint. The historical input is preserved;
+only its eligibility as an ordinary acquisition source changes.
+
 ## OSRS Wiki content
 
 The Wiki-derived resources listed below adapt content by **Old School RuneScape

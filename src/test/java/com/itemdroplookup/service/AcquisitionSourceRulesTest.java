@@ -36,7 +36,8 @@ public class AcquisitionSourceRulesTest
             }
         }
         assertEquals(28, historicalNames.size());
-        assertEquals(949 + 21 + 2 + 129, excluded);
+        // Legacy Shark (Sailing) adds 12 exclusions; its Raw seal meat was already excluded.
+        assertEquals(949 + 21 + 2 + 129 + 12, excluded);
         assertFalse(AcquisitionSourceRules.isOrdinaryDrop("Super restore(4)", "Kamil"));
         assertTrue(AcquisitionSourceRules.isOrdinaryDrop("Super restore(4)", "Kalphite Queen"));
         assertTrue(AcquisitionSourceRules.isOrdinaryDrop("Coins", "Bloodthirsty future monster"));

@@ -17,8 +17,11 @@ They do not claim copyright in public-domain scaffolding or third-party material
 - Unused OSRSBox input/output data and its converter are absent from the current
   tree and runtime JAR. Historical copies remain under the upstream GPL/Wiki/Jagex
   terms described in THIRD_PARTY_NOTICES.md and licenses/OSRSBox-GPL-3.0.txt.
-- Runtime diagnostics are outside the JAR. All seven active lookup JSON files
-  are unchanged from the tested development checkpoint 09c6eb6.
+- Development diagnostics and evidence fixtures are outside the runtime JAR.
+  The bundled datasets have evolved since the original development checkpoint;
+  their current identity is recorded in `lookup_build.properties` and checked
+  by `tools/check_report_identity.py`. Per-source evidence and exceptions remain
+  in THIRD_PARTY_NOTICES.md and the data provenance documentation.
 
 ## Price API distinction disclosed for review
 

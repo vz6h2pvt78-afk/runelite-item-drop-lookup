@@ -30,6 +30,11 @@ public class CopyReportTest
 
     @Test public void copyIsManualAndUsesSubmittedQueryWithoutResettingMenus() throws Exception
     {
+        java.util.Properties build = new java.util.Properties();
+        try (java.io.InputStream in = getClass().getResourceAsStream("/lookup_build.properties"))
+        {
+            build.load(in);
+        }
         SwingUtilities.invokeAndWait(() -> {
             List<String> copied = new ArrayList<>();
             ItemDropLookupPanel panel = panel(copied::add);
@@ -51,7 +56,7 @@ public class CopyReportTest
             assertFalse(report.contains("UNSUBMITTED"));
             assertFalse(report.contains("NPC area:"));
             assertFalse(report.contains("Detail source:"));
-            assertTrue(report.contains("Build: development-"));
+            assertTrue(report.contains("Build: " + build.getProperty("build") + "\n"));
             assertTrue(report.contains("Data schemas: access=1; acquisition=1; locations=1"));
             assertTrue(report.matches("(?s).*Dataset: [a-f0-9]{16}\\n"));
             assertEquals("Shops", method.getSelectedItem());

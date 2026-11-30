@@ -1,0 +1,125 @@
+{
+  "oldTitle": "Shark (Sailing)",
+  "targetTitle": "Shark (Sailing alpha)",
+  "revisionId": 15226271,
+  "sourceUrl": "https://oldschool.runescape.wiki/w/Shark_(Sailing_alpha)?oldid=15226271",
+  "moveLog": {
+    "logid": 929420,
+    "ns": 0,
+    "title": "Shark (Sailing)",
+    "pageid": 0,
+    "logpage": 573487,
+    "revid": 15226271,
+    "params": {
+      "target_ns": 0,
+      "target_title": "Shark (Sailing alpha)",
+      "suppressredirect": true
+    },
+    "type": "move",
+    "action": "move",
+    "user": "Data",
+    "timestamp": "2026-06-05T18:39:11Z",
+    "comment": ""
+  },
+  "wikitext": "{{Sailing Beta Content|alpha}}\n{{Switch infobox\n|text1 = In combat\n|item1 =\n{{Infobox Monster\n|name = Shark\n|image = [[File:Shark (sailing).png|250x250px]]\n|release = [[20 March]] [[2025]]\n|update = Sailing Alpha Live Now!\n|members = Yes\n|combat = 57\n|size = 2\n|examine = A predator of the sea.\n|xpbonus = \n|max hit = 4\n|aggressive = \n|poisonous = \n|attack style = Slash\n|attack speed = 4\n|hitpoints = 60\n|att = 100\n|str = 30\n|def = 0\n|mage = 1\n|range = 0\n|attbns = 0\n|strbns = 0\n|amagic = 0\n|mbns = 0\n|arange = 0\n|rngbns = 0\n|dstab = 0\n|dslash = 0\n|dcrush = 0\n|dmagic = 0\n|dlight = 50\n|dstandard = 50\n|dheavy = 20\n|poisonresistance = 0\n|venomresistance = 0\n|id = beta15039\n|leagueRegion = N/A\n}}\n|text2 = Defeated\n|item2 =\n{{Infobox NPC\n|name = Shark\n|image = [[File:Shark (defeated).png|250px]]\n|release = [[20 March]] [[2025]]\n|update = Sailing Alpha Live Now!\n|level = 57\n|members = Yes\n|location = \n|options = Harvest\n|examine = A predator of the sea.\n|map = No\n|id = beta15040\n|leagueRegion = No\n}}\n}}\n'''Sharks''' are predatory fish found in the [[March 2025 Sailing Alpha|Sailing alpha]] around [[Karamja]], such as near the [[Mudskipper Sound]], and south of the [[Ship Yard]].\n\nThey are intended to be killed via naval combat as part of [[Bounty tasks]] (unavailable in the alpha) through which they will drop a specific item, similar to Hunter rumours.\n\n==Location==\n{{LocTableHead}}\n{{LocLine\n|Name = Shark\n|location = [[Mudskipper Sound]]\n|levels = 57\n|members = Yes\n|spawns = 7\n|mapID = -2\n|x:2960,y:3080|\n|mtype = square\n|r=12\n|zoom=2\n|leagueRegion = N/A\n}}\n{{LocLine\n|Name = Shark\n|location = [[Ship Yard]]\n|levels = 57\n|members = Yes\n|spawns = 3\n|mapID = -2\n|x:2990,y:2995|\n|mtype = square\n|r=12\n|zoom=2\n|leagueRegion = N/A\n}}\n{{LocLine\n|Name = Shark\n|location = [[Khazard's Channel]]\n|levels = 57\n|members = Yes\n|spawns = 8\n|mapID = -2\n|x:2706,y:3083|\n|mtype = square\n|r=9\n|zoom=2\n|leagueRegion = N/A\n}}\n{{LocLine\n|Name = Shark\n|location = [[Anglerfish's Light]]\n|levels = 57\n|members = Yes\n|spawns = 3\n|mapID = -2\n|x:2845,y:2270|\n|mtype = square\n|r=9\n|zoom=2\n|leagueRegion = N/A\n}}\n{{LocTableBottom}}\n\n==Drops==\n{{DropLogProject|kills=28}}\n\n===100%===\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Bones|quantity=1|rarity=Always}}\n{{DropsTableBottom}}\n\n===Fish===\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Raw seal meat|quantity=1|rarity=}}\n{{DropsLine|name=Raw tuna|quantity=1|rarity=}}\n{{DropsLine|name=Raw swordfish|quantity=1|rarity=}}\n{{DropsTableBottom}}\n\n===Supplies===\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Oak plank|quantity=3|rarity=}}\n{{DropsLine|name=Teak plank|quantity=4|rarity=}}\n{{DropsLine|name=Uncut ruby|quantity=1|rarity=}}\n{{DropsTableBottom}}\n\n===Herbs===\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Grimy marrentill|quantity=1|rarity=}}\n{{DropsLine|name=Grimy irit leaf|quantity=1|rarity=}}\n{{DropsLine|name=Grimy avantoe|quantity=1|rarity=}}\n{{DropsLine|name=Grimy dwarf weed|quantity=1|rarity=}}\n{{DropsTableBottom}}\n\n===Other===\n{{DropsTableHead|bucket=no}}\n{{DropsLine|name=Coins|quantity=1095-2296|rarity=}}\n{{DropsLine|name=Rune med helm|quantity=1|rarity=}}\n\n{{Sailing pre-release content}}",
+  "wikitextSha256": "49f1a5302d9bda385e7b060fb638c083d0e0b51878c7717cc499983354733fd1",
+  "rawRows": [
+    {
+      "itemName": "Bones",
+      "monsterName": "Shark (Sailing)",
+      "quantity": "1",
+      "dropRate": "Always",
+      "notes": ""
+    },
+    {
+      "itemName": "Coins",
+      "monsterName": "Shark (Sailing)",
+      "quantity": "1095-2296",
+      "dropRate": "",
+      "notes": ""
+    },
+    {
+      "itemName": "Grimy avantoe",
+      "monsterName": "Shark (Sailing)",
+      "quantity": "1",
+      "dropRate": "",
+      "notes": ""
+    },
+    {
+      "itemName": "Grimy dwarf weed",
+      "monsterName": "Shark (Sailing)",
+      "quantity": "1",
+      "dropRate": "",
+      "notes": ""
+    },
+    {
+      "itemName": "Grimy irit leaf",
+      "monsterName": "Shark (Sailing)",
+      "quantity": "1",
+      "dropRate": "",
+      "notes": ""
+    },
+    {
+      "itemName": "Grimy marrentill",
+      "monsterName": "Shark (Sailing)",
+      "quantity": "1",
+      "dropRate": "",
+      "notes": ""
+    },
+    {
+      "itemName": "Oak plank",
+      "monsterName": "Shark (Sailing)",
+      "quantity": "3",
+      "dropRate": "",
+      "notes": ""
+    },
+    {
+      "itemName": "Raw seal meat",
+      "monsterName": "Shark (Sailing)",
+      "quantity": "1",
+      "dropRate": "",
+      "notes": ""
+    },
+    {
+      "itemName": "Raw swordfish",
+      "monsterName": "Shark (Sailing)",
+      "quantity": "1",
+      "dropRate": "",
+      "notes": ""
+    },
+    {
+      "itemName": "Raw tuna",
+      "monsterName": "Shark (Sailing)",
+      "quantity": "1",
+      "dropRate": "",
+      "notes": ""
+    },
+    {
+      "itemName": "Rune med helm",
+      "monsterName": "Shark (Sailing)",
+      "quantity": "1",
+      "dropRate": "",
+      "notes": ""
+    },
+    {
+      "itemName": "Teak plank",
+      "monsterName": "Shark (Sailing)",
+      "quantity": "4",
+      "dropRate": "",
+      "notes": ""
+    },
+    {
+      "itemName": "Uncut ruby",
+      "monsterName": "Shark (Sailing)",
+      "quantity": "1",
+      "dropRate": "",
+      "notes": ""
+    }
+  ],
+  "rawDropsSha256": "941814b8a2d36574902ca841cd64cf98482694b925ebdf232a0ad82a5a17ca75",
+  "provenance": {
+    "url": "https://oldschool.runescape.wiki/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&titles=Shark+%28Sailing+alpha%29%7CRaw+seal+meat&list=logevents&letype=move&letitle=Shark+%28Sailing%29&lelimit=20&format=json&formatversion=2",
+    "fetchedAt": "2026-11-07T18:50:08.930567+00:00",
+    "sha256": "aea910a0406afa707776751d10d2bd609311f3f82cea4eace0a0b544e60f1561"
+  }
+}

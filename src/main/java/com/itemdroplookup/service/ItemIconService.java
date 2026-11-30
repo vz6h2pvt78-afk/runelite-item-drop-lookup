@@ -57,7 +57,7 @@ public final class ItemIconService implements ItemIconProvider
                 Integer id = exactId(canonicalName, items.search(canonicalName));
                 if (id == null) return;
                 ItemComposition definition = items.getItemComposition(id);
-                if (!acceptedDefinition(canonicalName, definition.getName(), definition.getNote(),
+                if (!acceptedDefinition(canonicalName, definition.getId(), definition.getName(), definition.getNote(),
                         definition.getPlaceholderTemplateId())) return;
                 AsyncBufferedImage image = items.getImage(id);
                 image.onLoaded(() -> { if (current.getAsBoolean()) ready.accept(image); });
@@ -79,7 +79,17 @@ public final class ItemIconService implements ItemIconProvider
             if (result != null && result != candidate.getId()) return null;
             result = candidate.getId();
         }
-        return result != null ? result : REVIEWED_ICON_IDS.get(canonicalName.toLowerCase(Locale.ROOT));
+        Integer reviewed = REVIEWED_ICON_IDS.get(canonicalName.toLowerCase(Locale.ROOT));
+        // A conflicting index entry cannot silently replace a reviewed native identity.
+        if (reviewed != null && result != null && !reviewed.equals(result)) return null;
+        return result != null ? result : reviewed;
+    }
+
+    static boolean acceptedDefinition(String canonicalName, int id, String name, int noteTemplate, int placeholderTemplate)
+    {
+        Integer reviewed = REVIEWED_ICON_IDS.get(canonicalName.toLowerCase(Locale.ROOT));
+        if (reviewed != null && id != reviewed) return false;
+        return acceptedDefinition(canonicalName, name, noteTemplate, placeholderTemplate);
     }
 
     static boolean acceptedDefinition(String canonicalName, String name, int noteTemplate, int placeholderTemplate)
