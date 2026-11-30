@@ -111,6 +111,7 @@ final class ItemSearchSelection
         // Unqualified potion families deliberately retain their existing dose view.
         exactCatalogItem = family.isPresent() && !explicitDose ? Optional.empty() : prices.findExactItemName(canonicalQuery)
                 .or(() -> dropsService.findReviewedSourceItemName(canonicalQuery))
+                .or(() -> sourceService.findReclaimedItemName(canonicalQuery))
                 .or(() -> canonicalSelection ? Optional.of(canonicalQuery) : Optional.empty());
         String lookup = family.isPresent() && !explicitDose ? family.get() : exactCatalogItem.orElse(query);
         List<DropSource> foundDrops = dropsService.searchByItemName(lookup);

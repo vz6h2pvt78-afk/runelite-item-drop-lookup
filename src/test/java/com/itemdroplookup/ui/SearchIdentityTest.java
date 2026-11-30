@@ -14,6 +14,21 @@ public class SearchIdentityTest
     private final ItemPriceLookupService prices=new ItemPriceLookupService(gson);
     private ItemSearchSelection search(String q) { return new ItemSearchSelection(q,drops,sources,prices); }
 
+    @Test public void removingReclaimShopKeepsExactItemAndNeverSubstitutesItsUpgrade()
+    {
+        for (String query : List.of("Barrelchest anchor", "barrelchestanchor", "  BARRELCHEST ANCHOR  "))
+        {
+            ItemSearchSelection selected = search(query);
+            assertEquals(List.of("Barrelchest anchor"), selected.choices());
+            assertTrue(selected.drops.isEmpty());
+            assertTrue(selected.sources.isEmpty());
+        }
+        assertEquals(List.of("Barrelchest anchor imbue scroll"), search("Barrelchest anchor imbue scroll").choices());
+        assertFalse(search("Barrelchest anchor imbue scroll").sources.isEmpty());
+        for (String query : List.of("barrel", "anchor", "Barrelchest anchor (broken)", "Shark jaw (Sailing alpha)"))
+            assertFalse(query, sources.findReclaimedItemName(query).isPresent());
+    }
+
     @Test public void uniqueCanonicalFormattingCannotSubstituteAvailableChargedOrPoisonedVariants()
     {
         for (String[] example : new String[][] {

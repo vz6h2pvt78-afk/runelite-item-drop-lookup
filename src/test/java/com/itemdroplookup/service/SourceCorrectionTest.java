@@ -36,6 +36,7 @@ public class SourceCorrectionTest
             if (!row.get("sourceName").getAsString().equals("Lost Property shop")) continue;
             removed++;
             String item = row.get("itemName").getAsString();
+            assertEquals(item, java.util.Optional.of(item), sources.findReclaimedItemName(item));
             assertTrue(item, sources.findByExactNames(Set.of(item)).stream()
                     .noneMatch(s -> s.getSourceName().equals("Lost Property shop")));
             assertTrue(item, sources.discoverByItemName(item).stream()

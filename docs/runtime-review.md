@@ -4,6 +4,9 @@ This update keeps the submitted S49 feature set and adds focused corrections:
 exclude the Lost Property reclaim shop and verified Sailing alpha/beta records,
 correct two TzHaar equipment shops to Tokkul, show verified superior Slayer
 task/unlock prerequisites, and reject conflicting IDs for reviewed item icons.
+Known items from the removed reclaim shop remain identifiable by exact or
+unique compact name; missing acquisition coverage cannot substitute an upgrade
+such as a Barrelchest anchor imbue scroll for the anchor itself.
 It does not include the separate clue-reward, expanded browse, bones/ashes or
 superior-unique-outcome development branches.
 
@@ -55,3 +58,8 @@ Primary review references:
 The maintainer authorized this conservative update and automated verification
 without another human testing session. This does not represent new live-game
 or visual acceptance, nor approval by RuneLite.
+
+One explicitly reviewed loose-search difference is `west`: removing Western
+banner's invalid reclaim source lets the existing fuzzy search find nest items.
+Exact `Western banner` and unique compact `westernbanner` still identify the
+banner with no recorded sources. The general matching algorithm is unchanged.

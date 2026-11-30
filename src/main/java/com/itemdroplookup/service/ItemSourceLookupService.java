@@ -94,6 +94,7 @@ public class ItemSourceLookupService
     private final AcquisitionEventLookupService events;
     private List<ItemSourceRecord> itemSourceRecords;
     private final Map<String, ItemSource> bulkByStockLabel = new HashMap<>();
+    private final Set<String> reclaimedItemNames = new HashSet<>();
 
     @Inject
     public ItemSourceLookupService(Gson gson, AcquisitionEventLookupService events)
@@ -133,6 +134,18 @@ public class ItemSourceLookupService
         return ItemNameMatching.bestMatches(query, getItemSourceRecords(), record -> record.itemName).stream()
                 .map(record -> record.bulkSource != null ? record.bulkSource : record.toSource(null))
                 .collect(Collectors.toList());
+    }
+
+    /** A removed reclaim service must not erase a known item's exact identity. */
+    public java.util.Optional<String> findReclaimedItemName(String query)
+    {
+        if (query == null || query.trim().isEmpty()) return java.util.Optional.empty();
+        getItemSourceRecords();
+        for (String name : reclaimedItemNames)
+            if (name.equalsIgnoreCase(query.trim())) return java.util.Optional.of(name);
+        List<String> matches = ItemNameMatching.bestMatches(query, reclaimedItemNames, name -> name);
+        return matches.size() == 1 && ItemNameMatching.rank(query, matches.get(0)) <= 1
+                ? java.util.Optional.of(matches.get(0)) : java.util.Optional.empty();
     }
 
     /** Exact reviewed family members only; retain all original source records and order. */
@@ -343,6 +356,10 @@ public class ItemSourceLookupService
             List<ItemSourceRecord> records = gson.fromJson(reader, listType);
 
             if (records == null) return Collections.emptyList();
+            if (SHOP_RESOURCE.equals(resource))
+                records.stream().filter(record -> "Lost Property shop".equals(record.sourceName)
+                        && record.itemName != null && AcquisitionSourceRules.isPlayableItem(record.itemName))
+                        .forEach(record -> reclaimedItemNames.add(record.itemName));
             records.removeIf(record -> !AcquisitionSourceRules.isPlayableItem(record.itemName)
                     || !AcquisitionSourceRules.isAcquisitionSource(record.sourceName));
             return records;
