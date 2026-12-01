@@ -2,7 +2,7 @@
 
 **Find where and how to obtain any item.**
 
-Formerly Item Drop Lookup; existing installations and settings are retained.
+Formerly Item Drop Lookup; existing installations and settings are retained. See the [release notes](docs/release-notes.md).
 
 Find OSRS item drops, shops and selected gathering, rewards and loot methods from the RuneLite sidebar.
 
@@ -117,7 +117,8 @@ not relicense Wiki content, historical OSRSBox data or public-domain scaffolding
 See [license scope and source review](docs/license-review.md), including the
 documented distinction between Wiki text licensing and numerical price API data.
 
-Development and review used OpenAI Codex/ChatGPT assistance. The maintainer is
-responsible for the submitted code and data. This project is not affiliated
-with Jagex, RuneLite, Weird Gloop or the OSRS Wiki. RuneScape and Old School
-RuneScape are Jagex trademarks.
+Obtainable was started and is maintained by ApolloLumen. OpenAI Codex and
+ChatGPT assisted with development and review.
+
+This project is not affiliated with Jagex, RuneLite, Weird Gloop or the OSRS
+Wiki. RuneScape and Old School RuneScape are Jagex trademarks.

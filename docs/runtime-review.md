@@ -1,4 +1,4 @@
-# Obtainable runtime review — 2026-11-30
+# Obtainable runtime review
 
 This update keeps the submitted S49 feature set and adds focused corrections:
 exclude the Lost Property reclaim shop and verified Sailing alpha/beta records,
@@ -19,7 +19,7 @@ superior-unique-outcome development branches.
 - Item icons use RuneLite's ItemManager and ClientThread. Reviewed IDs must
   match the native definition, exact name and non-note/non-placeholder form.
 - Wiki links open only after a button click through LinkBrowser.browse.
-  Query strings are URL-encoded; evidence links are restricted to the Wiki.
+  Query strings are URL-encoded. Bundled acquisition evidence cites the Wiki.
 - Copy report writes only after its button is clicked. It includes the lookup,
   selected source/filter state and bundled build/data identity. There is no
   clipboard read, automatic export or clipboard retry loop.
@@ -38,26 +38,8 @@ config group/key changes or alternate build permissions were added.
 Tests, previews, data preparation scripts and evidence fixtures are development
 tools; they are excluded from the runtime JAR.
 
-The exact submitted S49 and S60 source archives both passed local official
-Plugin Hub tooling v6 builds against RuneLite 1.13.8 on 2026-11-30, including the
-official API checks. The original PR had no review submission or public rejection
-reason at the start of this audit. Passing packaging is not approval.
-
-RuneLite's review documentation says automated approval covers most simple
-updates, with other cases requiring human review or bot configuration. It does
-not promise automatic approval for every successful build. The underlying
-plugin change is large; the public size label alone does not establish why
-this particular PR has not been approved.
-
-Primary review references:
-
-- https://github.com/runelite/runelite/wiki/Plugin-Hub-Review
-- https://github.com/runelite/runelite/wiki/Rejected-or-Rolled-Back-Features
-- https://github.com/runelite/plugin-hub/blob/master/README.md
-
-The maintainer authorized this conservative update and automated verification
-without another human testing session. This does not represent new live-game
-or visual acceptance, nor approval by RuneLite.
+Review the current Plugin Hub build checks on the submission before release.
+For native testing, see the [manual testing checklist](manual-testing.md).
 
 One explicitly reviewed loose-search difference is `west`: removing Western
 banner's invalid reclaim source lets the existing fuzzy search find nest items.
