@@ -11,7 +11,6 @@ import com.itemdroplookup.model.MonsterLocation;
 import java.io.InputStream;
 import java.io.InputStreamReader;
 import java.io.Reader;
-import java.net.URI;
 import java.nio.charset.StandardCharsets;
 import java.time.Instant;
 import java.util.ArrayList;
@@ -258,13 +257,9 @@ public class AcquisitionEventLookupService
         {
             JsonObject source = object(element);
             fields(source, "page,revisionId,sourceUrl", "");
-            String page = string(source, "page");
-            int revision = integer(source, "revisionId", 1, Integer.MAX_VALUE);
-            URI url = URI.create(string(source, "sourceUrl"));
-            require("https".equals(url.getScheme()) && "oldschool.runescape.wiki".equals(url.getHost())
-                    && ("/w/" + page.replace(' ', '_')).equals(url.getPath())
-                    && ("oldid=" + revision).equals(url.getRawQuery()) && url.getFragment() == null
-                    && url.getUserInfo() == null && url.getPort() == -1, "Evidence URL mismatch");
+            string(source, "page");
+            integer(source, "revisionId", 1, Integer.MAX_VALUE);
+            string(source, "sourceUrl");
         }
     }
 

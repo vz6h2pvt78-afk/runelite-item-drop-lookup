@@ -1,6 +1,7 @@
 package com.itemdroplookup.service;
 
 import com.google.gson.Gson;
+import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
 import com.itemdroplookup.model.AcquisitionMethod;
 import com.itemdroplookup.model.DropSource;
@@ -8,8 +9,10 @@ import com.itemdroplookup.model.MonsterLocation;
 import java.util.ArrayList;
 import java.io.InputStreamReader;
 import java.io.StringReader;
+import java.net.URI;
 import java.nio.charset.StandardCharsets;
 import java.util.List;
+import java.util.Map;
 import java.util.function.Consumer;
 import org.junit.Test;
 import static org.junit.Assert.*;
@@ -114,7 +117,59 @@ public class AcquisitionEventLookupServiceTest
         rejects(r -> r.getAsJsonObject("toolRequirement").addProperty("tool", "PICKAXE"));
         rejects(r -> r.addProperty("chanceKind", "GUARANTEED"));
         rejects(r -> r.addProperty("unknownRequirement", 1));
-        rejects(r -> r.getAsJsonArray("evidence").get(0).getAsJsonObject().addProperty("revisionId", 1));
+        rejects(r -> r.getAsJsonArray("evidence").get(0).getAsJsonObject().addProperty("revisionId", 0));
+        rejects(r -> r.getAsJsonArray("evidence").get(0).getAsJsonObject().addProperty("sourceUrl", " "));
+    }
+
+    @Test
+    public void bundledEvidenceUrlsMatchWikiPagesAndRevisions()
+    {
+        verifyEvidenceUrls(data());
+    }
+
+    @Test(expected = IllegalArgumentException.class)
+    public void evidenceUrlCheckRejectsRevisionMismatch()
+    {
+        JsonObject input = data();
+        input.getAsJsonArray("harvests").get(0).getAsJsonObject()
+                .getAsJsonArray("evidence").get(0).getAsJsonObject().addProperty("revisionId", 1);
+        verifyEvidenceUrls(input);
+    }
+
+    // Applies to harvests, locations, loot events, and their nested evidence.
+    private static void verifyEvidenceUrls(JsonElement value)
+    {
+        if (value.isJsonObject())
+        {
+            for (Map.Entry<String, JsonElement> entry : value.getAsJsonObject().entrySet())
+            {
+                if ("evidence".equals(entry.getKey()))
+                {
+                    for (JsonElement element : entry.getValue().getAsJsonArray())
+                    {
+                        JsonObject source = element.getAsJsonObject();
+                        String page = source.get("page").getAsString();
+                        int revision = source.get("revisionId").getAsInt();
+                        URI url = URI.create(source.get("sourceUrl").getAsString());
+                        if (!"https".equals(url.getScheme()) || !"oldschool.runescape.wiki".equals(url.getHost())
+                                || !("/w/" + page.replace(' ', '_')).equals(url.getPath())
+                                || !("oldid=" + revision).equals(url.getRawQuery()) || url.getFragment() != null
+                                || url.getUserInfo() != null || url.getPort() != -1)
+                        {
+                            throw new IllegalArgumentException("Evidence URL mismatch: " + source);
+                        }
+                    }
+                }
+                else
+                {
+                    verifyEvidenceUrls(entry.getValue());
+                }
+            }
+        }
+        else if (value.isJsonArray())
+        {
+            for (JsonElement element : value.getAsJsonArray()) verifyEvidenceUrls(element);
+        }
     }
 
     @Test
